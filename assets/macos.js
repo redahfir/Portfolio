@@ -827,7 +827,7 @@
       '<rect x="22" y="4" width="116" height="80" rx="6" fill="#1c1c1e"/><rect x="26" y="8" width="108" height="72" rx="2" fill="url(#amscr)"/><rect x="72" y="8" width="16" height="3" rx="1.5" fill="#1c1c1e"/>' +
       '<path d="M6 86 H154 L150 94 Q148 97 144 97 H16 Q12 97 10 94 Z" fill="#c9ccd2"/><rect x="66" y="86" width="28" height="3" rx="1.5" fill="#a5a9b0"/></svg>' +
       '<h1>Reda Bouali</h1><div class="ver">Portfolio · édition 2026</div>' +
-      '<dl><dt>Poste</dt><dd>Alternant IT · Resonances</dd><dt>Formation</dt><dd>L3 Informatique IA · Cnam</dd><dt>Diplôme</dt><dd>BTS SIO SISR</dd><dt>Domaines</dt><dd>Cyber · Données · Cloud</dd><dt>Région</dt><dd>Hauts-de-France</dd><dt>macOS</dt><dd>Portfolio 26.2</dd></dl>' +
+      '<dl><dt>Poste</dt><dd>Alternant IT · Resonances</dd><dt>Formation</dt><dd>L3 Informatique IA · Cnam</dd><dt>Diplôme</dt><dd>BTS SIO SISR (2026)</dd><dt>Domaines</dt><dd>Cyber · Données · Cloud</dd><dt>Région</dt><dd>Hauts-de-France</dd><dt>macOS</dt><dd>Portfolio 26.2</dd></dl>' +
       '<button class="mac-btn btn more">Plus d’infos…</button><div class="legal">™ et © 2026 Reda Bouali.<br>Tous droits réservés.</div></div>';
     $('.more', win.content).addEventListener('click', function () { openApp('about'); });
     return win;
@@ -855,7 +855,7 @@
           .map(function (c) { return '  <span class="g">' + esc(c[0]).padEnd(c[0].indexOf('<') > -1 ? 24 : 18) + '</span><span class="d">' + c[1] + '</span>'; }).join('\n');
       },
       whoami: function () { return 'reda — <span class="b">Reda Bouali</span>, alternant IT chez Resonances, L3 Informatique option IA au Cnam.'; },
-      about: function () { return ['<span class="b">Reda Bouali</span>', '  • Alternant IT — Resonances (depuis sept. 2026)', '  • L3 Informatique option IA — Cnam Lille', '  • BTS SIO SISR — Lycée Henri Wallon, Valenciennes', '  • Objectif : cybersécurité &amp; IA'].join('\n'); },
+      about: function () { return ['<span class="b">Reda Bouali</span>', '  • Alternant IT — Resonances (depuis sept. 2026)', '  • L3 Informatique option IA — Cnam Lille', '  • BTS SIO SISR obtenu (2026) — Lycée Henri Wallon, Valenciennes', '  • Objectif : cybersécurité &amp; IA'].join('\n'); },
       experience: function () { return ['<span class="m">2026 →</span> Alternant IT · Resonances — données, cloud, automatisation', '<span class="m">2026</span>   Stage · Imagix (Mons) — Zabbix, Python/MySQL, GLPI, n8n', '<span class="m">2025</span>   Stage · Imagix (Mons) — VLAN, pare-feu, DMZ, GLPI'].join('\n'); },
       skills: function () {
         var s = [['Données', 'PostgreSQL · Airtable · MySQL · benchmark'], ['Cloud/DevOps', 'Docker · Caddy · Tailscale · Clever Cloud · n8n'], ['Systèmes', 'Linux Debian/Ubuntu · Windows Server · AD · GPO'], ['Réseau', 'OPNsense · VLAN · DHCP · VPN · DMZ'], ['Supervision', 'Zabbix · GLPI'], ['Code', 'Python · Bash · PowerShell · HTML/CSS/JS']];
@@ -951,7 +951,7 @@
     var html = '';
     if (p === 'general') {
       html = '<div class="set-hero"><div class="av">RB</div><b>Reda Bouali</b><span>Alternant IT · L3 Informatique option IA</span></div>' +
-        '<div class="set-group"><div class="set-row"><div class="k">Nom</div><div>Reda Bouali</div></div><div class="set-row"><div class="k">Poste</div><div>Alternant IT — Resonances</div></div><div class="set-row"><div class="k">Formation</div><div>L3 Informatique option IA — Cnam</div></div><div class="set-row"><div class="k">Diplôme</div><div>BTS SIO SISR</div></div><div class="set-row"><div class="k">Langues</div><div>Français, arabe</div></div></div>' +
+        '<div class="set-group"><div class="set-row"><div class="k">Nom</div><div>Reda Bouali</div></div><div class="set-row"><div class="k">Poste</div><div>Alternant IT — Resonances</div></div><div class="set-row"><div class="k">Formation</div><div>L3 Informatique option IA — Cnam</div></div><div class="set-row"><div class="k">Diplôme</div><div>BTS SIO SISR (obtenu en 2026)</div></div><div class="set-row"><div class="k">Langues</div><div>Français, arabe</div></div></div>' +
         '<div class="set-group"><div class="set-row"><div class="k">Mise à jour de logiciels<small>Portfolio 26.2 — décembre 2026</small></div><div style="color:var(--text-2)">À jour</div></div><div class="set-row"><div class="k">À propos de ce Mac</div><button class="mac-btn act-about">Ouvrir…</button></div></div>';
     } else if (p === 'appearance') {
       var mode = store.get('mac-theme', 'light'), acc = store.get('mac-accent', 'blue');
