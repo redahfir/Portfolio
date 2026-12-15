@@ -135,21 +135,6 @@ const IOS_ICONS = [
       <circle cx="19.5" cy="30" r="2" fill="#007AFF" fill-opacity=".8"/>
       <circle cx="19.5" cy="38" r="2" fill="#007AFF" fill-opacity=".6"/>
     </svg>`
-  },
-  {
-    id: 'admin', label: 'Admin', url: '',
-    svg: `<svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <linearGradient id="ig-admin" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#1c1c2e"/>
-          <stop offset="100%" stop-color="#0d0d1a"/>
-        </linearGradient>
-      </defs>
-      <rect width="60" height="60" rx="13" fill="url(#ig-admin)"/>
-      <path d="M30 7 L47 14.5 L47 30 C47 41.5 39 49 30 53 C21 49 13 41.5 13 30 L13 14.5 Z" fill="none" stroke="rgba(255,59,48,.5)" stroke-width="1.5"/>
-      <path d="M30 10 L44 16.8 L44 30 C44 40 37.5 46.8 30 50.2 C22.5 46.8 16 40 16 30 L16 16.8 Z" fill="rgba(255,59,48,.82)"/>
-      <path d="M22 30 L27.5 35.5 L38 25" stroke="white" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-    </svg>`
   }
 ];
 
@@ -575,8 +560,11 @@ class HomeScreen {
     this.wrapper.appendChild(m);
     this._adminModal = m;
 
-    const ADMIN_USER = 'reda';
-    const ADMIN_PASS = 'reda2026';
+    /* Mode admin retiré : un mot de passe écrit dans un fichier JS public
+       était lisible par tout le monde (et les modifications n'étaient
+       de toute façon pas enregistrées côté serveur). */
+    const ADMIN_USER = null;
+    const ADMIN_PASS = null;
 
     const loginBtn = m.querySelector('#ios-adm-login');
     const errEl    = m.querySelector('#ios-adm-error');
@@ -590,7 +578,7 @@ class HomeScreen {
       };
       const hIn  = await hash(pass);
       const hExp = await hash(ADMIN_PASS);
-      if (user === ADMIN_USER && hIn === hExp) {
+      if (ADMIN_USER && user === ADMIN_USER && hIn === hExp) {
         errEl.style.display = 'none';
         m.classList.remove('ios-adm-show');
         this._enterAdmin();

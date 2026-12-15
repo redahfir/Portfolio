@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Expériences professionnelles de Reda Bouali — stages en BTS SIO SISR.">
-  <title>Expériences | Reda Bouali — BTS SIO SISR</title>
+  <meta name="description" content="Expériences de Reda Bouali — alternance chez Resonances et stages BTS SIO SISR.">
+  <title>Expériences | Reda Bouali — Portfolio</title>
   <script>
-    (function(){var t=localStorage.getItem('theme')||'light',a=localStorage.getItem('accent')||'indigo',s=localStorage.getItem('size')||'md',f=localStorage.getItem('font')||'sf',r=document.documentElement;r.setAttribute('data-theme',t);r.setAttribute('data-accent',a);r.setAttribute('data-size',s);r.setAttribute('data-font',f);})();
+    (function(){var t=localStorage.getItem('theme')||'light',a=localStorage.getItem('accent')||'indigo',s=localStorage.getItem('size')||'md',f=localStorage.getItem('font')||'sf',r=document.documentElement;r.setAttribute('data-theme',t);r.setAttribute('data-accent',a);r.setAttribute('data-size',s);r.setAttribute('data-font',f);try{if(window.top!==window.self&&window.parent.__MACOS__)r.classList.add('in-mac');}catch(e){}})();
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -116,9 +116,9 @@
       padding: 0;
     }
     .xp-tasks li {
-      display: flex;
-      align-items: flex-start;
-      gap: 0.6rem;
+      display: block;
+      position: relative;
+      padding-left: 1.1rem;
       font-size: 0.88rem;
       line-height: 1.55;
     }
@@ -126,7 +126,9 @@
     [data-theme="dark"]  .xp-tasks li { color: rgba(255,255,255,.75); }
     .xp-tasks li::before {
       content: '';
-      flex-shrink: 0;
+      position: absolute;
+      left: 0;
+      top: 0.15em;
       width: 6px;
       height: 6px;
       border-radius: 50%;
@@ -143,6 +145,7 @@
       height: 4px;
     }
     .xp-card-accent.orange { background: linear-gradient(90deg, #FF9500, #FFCC00); }
+    .xp-card-accent.purple { background: linear-gradient(90deg, #AF52DE, #5E5CE6); }
     .xp-card-accent.blue   { background: linear-gradient(90deg, #007AFF, #5AC8FA); }
   </style>
 </head>
@@ -213,7 +216,7 @@
     <div class="page-hero-inner reveal">
       <p class="section-eyebrow">Parcours</p>
       <h1 class="page-title">Expériences</h1>
-      <p class="page-subtitle">Mes stages professionnels réalisés dans le cadre du BTS SIO SISR.</p>
+      <p class="page-subtitle">Mon alternance en cours et mes stages réalisés pendant le BTS SIO SISR.</p>
     </div>
   </div>
 </section>
@@ -222,6 +225,44 @@
 <section class="section">
   <div class="container">
     <div class="xp-grid">
+
+      <!-- Alternance — en cours -->
+      <div class="ios-card xp-card reveal" style="padding:0">
+        <div class="xp-card-accent purple"></div>
+        <div class="xp-card-header">
+          <div class="xp-meta-row">
+            <span class="xp-badge">Alternance — en cours</span>
+            <span class="xp-date-badge">Depuis sept. 2026</span>
+          </div>
+          <h2 class="xp-title">Alternant IT — Données, cloud &amp; automatisation</h2>
+          <div class="xp-company-row">
+            <span class="xp-company">Resonances</span>
+            <span class="xp-location">🎓 En parallèle de la L3 Informatique (IA) au Cnam</span>
+          </div>
+        </div>
+        <div class="xp-card-body">
+          <p class="xp-intro">Alternance au sein de Resonances, société de conseil et d'outils métiers qui travaille notamment pour des acteurs des télécoms. Je m'occupe des sujets données, hébergement et automatisation autour d'Airtable, PostgreSQL, n8n et du cloud.</p>
+          <p class="xp-tasks-title">Missions réalisées</p>
+          <ul class="xp-tasks">
+            <li>Synchronisation <strong>Airtable → PostgreSQL</strong> avec <strong>n8n</strong> : PostgreSQL sert de miroir en lecture, mis à jour automatiquement (upsert, stockage JSONB, gestion des limites d'API)</li>
+            <li>Script <strong>Python</strong> de copie et de tests de charge : base de 17 tables (~336 000 lignes), recherches en moins d'une milliseconde et ~1 400 requêtes/s à 20 utilisateurs</li>
+            <li>Étude comparative des bases de données (Airtable, Baserow, PostgreSQL, MySQL, MariaDB, SQL Server) : coûts, limites, performances, sources</li>
+            <li>Serveur de test auto-hébergé : VM <strong>Ubuntu 24.04</strong> + <strong>Docker Compose</strong> (PostgreSQL, n8n, pgAdmin), HTTPS via <strong>Caddy</strong> et une CA locale, accès distant sécurisé avec <strong>Tailscale</strong></li>
+            <li>Hébergement managé sur <strong>Clever Cloud</strong> : documentation d'exploitation, script d'inventaire en lecture seule, plan d'archivage de grosses tables (plusieurs centaines de milliers de lignes) vers PostgreSQL</li>
+            <li>Recommandations sécurité et continuité (sauvegardes, rétention, PCA/PRA, gestion des accès)</li>
+          </ul>
+          <div class="xp-tags">
+            <span class="chip">PostgreSQL</span>
+            <span class="chip">n8n</span>
+            <span class="chip">Airtable API</span>
+            <span class="chip">Python</span>
+            <span class="chip">Docker</span>
+            <span class="chip">Caddy</span>
+            <span class="chip">Tailscale</span>
+            <span class="chip">Clever Cloud</span>
+          </div>
+        </div>
+      </div>
 
       <!-- Stage 2 — le plus récent en premier -->
       <div class="ios-card xp-card reveal" style="padding:0">
@@ -307,15 +348,15 @@
     </div>
     <div class="stats-grid reveal">
       <div class="stat-card ios-card">
-        <span class="stat-number" data-count="2">0</span>
-        <span class="stat-label">stages réalisés</span>
+        <span class="stat-number" data-count="3">0</span>
+        <span class="stat-label">expériences pro</span>
       </div>
       <div class="stat-card ios-card">
         <span class="stat-number" data-count="10" data-suffix=" sem.">0</span>
         <span class="stat-label">semaines de stage</span>
       </div>
       <div class="stat-card ios-card">
-        <span class="stat-number" data-count="7">0</span>
+        <span class="stat-number" data-count="13">0</span>
         <span class="stat-label">missions réalisées</span>
       </div>
       <div class="stat-card ios-card">
