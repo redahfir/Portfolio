@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Projets de Reda Bouali — réalisations techniques en BTS SIO SISR.">
-  <title>Projets | Reda Bouali — BTS SIO SISR</title>
+  <meta name="description" content="Projets de Reda Bouali — données, cloud, réseaux, sécurité et automatisation.">
+  <title>Projets | Reda Bouali — Portfolio</title>
   <script>
-    (function(){var t=localStorage.getItem('theme')||'light',a=localStorage.getItem('accent')||'indigo',s=localStorage.getItem('size')||'md',f=localStorage.getItem('font')||'sf',r=document.documentElement;r.setAttribute('data-theme',t);r.setAttribute('data-accent',a);r.setAttribute('data-size',s);r.setAttribute('data-font',f);})();
+    (function(){var t=localStorage.getItem('theme')||'light',a=localStorage.getItem('accent')||'indigo',s=localStorage.getItem('size')||'md',f=localStorage.getItem('font')||'sf',r=document.documentElement;r.setAttribute('data-theme',t);r.setAttribute('data-accent',a);r.setAttribute('data-size',s);r.setAttribute('data-font',f);try{if(window.top!==window.self&&window.parent.__MACOS__)r.classList.add('in-mac');}catch(e){}})();
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -79,7 +79,7 @@
     <div class="page-hero-inner reveal">
       <p class="section-eyebrow">Réalisations</p>
       <h1 class="page-title">Projets</h1>
-      <p class="page-subtitle">Projets techniques réalisés en formation et en stage, couvrant réseaux, sécurité et automatisation.</p>
+      <p class="page-subtitle">Projets réalisés en alternance, en stage, en formation et en perso : données, cloud, réseaux, sécurité et automatisation.</p>
     </div>
   </div>
 </section>
@@ -87,6 +87,110 @@
 <section class="section">
   <div class="container">
     <div class="projects-grid stagger-grid">
+      <article class="project-card ios-card">
+        <div class="project-header">
+          <div class="project-icon" style="background:linear-gradient(135deg,#336791,#1B3A57)">🐘</div>
+          <div class="project-meta">
+            <span class="project-type">Données · Alternance</span>
+            <span class="project-date">2026</span>
+          </div>
+        </div>
+        <h3 class="project-title">Synchronisation Airtable → PostgreSQL</h3>
+        <p class="project-desc">Workflow n8n qui lit le schéma Airtable, crée les tables PostgreSQL et fait un upsert de chaque enregistrement (JSONB). PostgreSQL devient un miroir en lecture, beaucoup plus rapide : recherches en moins d'une milliseconde contre plusieurs minutes via l'API.</p>
+        <div class="project-tags">
+          <span class="chip">n8n</span>
+          <span class="chip">PostgreSQL</span>
+          <span class="chip">Airtable API</span>
+          <span class="chip">JSONB</span>
+          <span class="chip">Python</span>
+        </div>
+        <div class="project-footer">
+          <a href="experiences.html" class="btn-ghost">Voir l'alternance →</a>
+        </div>
+      </article>
+      <article class="project-card ios-card">
+        <div class="project-header">
+          <div class="project-icon" style="background:linear-gradient(135deg,#2496ED,#0B5CAD)">🐳</div>
+          <div class="project-meta">
+            <span class="project-type">Infrastructure · Alternance</span>
+            <span class="project-date">2026</span>
+          </div>
+        </div>
+        <h3 class="project-title">Serveur Docker sécurisé</h3>
+        <p class="project-desc">VM Ubuntu Server 24.04 avec une stack Docker Compose (PostgreSQL 16, n8n, pgAdmin). Reverse proxy Caddy en HTTPS avec une autorité de certification locale, PostgreSQL en SSL obligatoire, accès distant via Tailscale. Script Python pour automatiser la configuration côté hôte et côté VM.</p>
+        <div class="project-tags">
+          <span class="chip">Ubuntu 24.04</span>
+          <span class="chip">Docker Compose</span>
+          <span class="chip">Caddy</span>
+          <span class="chip">TLS</span>
+          <span class="chip">Tailscale</span>
+        </div>
+        <div class="project-footer">
+          <a href="skills.html" class="btn-ghost">Voir les compétences →</a>
+        </div>
+      </article>
+      <article class="project-card ios-card">
+        <div class="project-header">
+          <div class="project-icon" style="background:linear-gradient(135deg,#5E5CE6,#3634A3)">☁️</div>
+          <div class="project-meta">
+            <span class="project-type">Cloud · Alternance</span>
+            <span class="project-date">2026</span>
+          </div>
+        </div>
+        <h3 class="project-title">PostgreSQL managé sur Clever Cloud</h3>
+        <p class="project-desc">Mode d'emploi illustré de la plateforme, script d'inventaire en lecture seule (tables, volumes, colonnes, clés) et plan d'archivage de grosses tables vers une base PostgreSQL dédiée : validation, copie filtrée, vérification, suppression par lots, surveillance.</p>
+        <div class="project-tags">
+          <span class="chip">Clever Cloud</span>
+          <span class="chip">PostgreSQL</span>
+          <span class="chip">PaaS</span>
+          <span class="chip">Documentation</span>
+          <span class="chip">PCA / PRA</span>
+        </div>
+        <div class="project-footer">
+          <a href="experiences.html" class="btn-ghost">Voir l'alternance →</a>
+        </div>
+      </article>
+      <article class="project-card ios-card">
+        <div class="project-header">
+          <div class="project-icon" style="background:linear-gradient(135deg,#34C759,#1E7B34)">📊</div>
+          <div class="project-meta">
+            <span class="project-type">Étude · Alternance</span>
+            <span class="project-date">2026</span>
+          </div>
+        </div>
+        <h3 class="project-title">Comparatif et benchmark de bases</h3>
+        <p class="project-desc">Comparatif Airtable, Baserow, PostgreSQL, MySQL, MariaDB et SQL Server (limites, coûts, performances, sources) complété par des tests de charge : copie d'une base de ~336 000 lignes, ~1 400 recherches/s à 20 utilisateurs simultanés.</p>
+        <div class="project-tags">
+          <span class="chip">Benchmark</span>
+          <span class="chip">SQL</span>
+          <span class="chip">Excel</span>
+          <span class="chip">Tests de charge</span>
+        </div>
+        <div class="project-footer">
+          <a href="experiences.html" class="btn-ghost">Voir l'alternance →</a>
+        </div>
+      </article>
+      <article class="project-card ios-card">
+        <div class="project-header">
+          <div class="project-icon" style="background:linear-gradient(135deg,#FF9F0A,#C93400)">🍔</div>
+          <div class="project-meta">
+            <span class="project-type">Projet perso</span>
+            <span class="project-date">2026</span>
+          </div>
+        </div>
+        <h3 class="project-title">Carte de fidélité Best Burger</h3>
+        <p class="project-desc">API de fidélité en Node.js (SQLite) avec cartes Google Wallet pour un restaurant. Conteneurisée avec Docker, publiée en HTTPS via Tailscale Funnel, sauvegarde automatique quotidienne de la base.</p>
+        <div class="project-tags">
+          <span class="chip">Node.js</span>
+          <span class="chip">SQLite</span>
+          <span class="chip">Google Wallet</span>
+          <span class="chip">Docker</span>
+          <span class="chip">Tailscale Funnel</span>
+        </div>
+        <div class="project-footer">
+          <a href="https://redahfir.github.io/best-burger/" target="_blank" rel="noopener" class="btn-ghost">Voir le site ↗</a>
+        </div>
+      </article>
 
       <article class="project-card ios-card">
         <div class="project-header">
@@ -181,7 +285,7 @@
           </div>
         </div>
         <h3 class="project-title">Portfolio BTS SIO</h3>
-        <p class="project-desc">Conception et développement de ce portfolio avec une esthétique inspirée de l'écosystème iOS/macOS. HTML, CSS et JavaScript purs, compatible GitHub Pages.</p>
+        <p class="project-desc">Ce portfolio reproduit un bureau macOS complet (barre de menus, Dock, fenêtres, Finder, Spotlight, Terminal) et une interface iOS sur mobile. HTML, CSS et JavaScript purs, hébergé sur GitHub Pages.</p>
         <div class="project-tags">
           <span class="chip">HTML/CSS</span>
           <span class="chip">JavaScript</span>
