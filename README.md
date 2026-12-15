@@ -10,7 +10,7 @@ Site statique (HTML/CSS/JS, sans framework) hébergé sur GitHub Pages.
   - `assets/macos.css` : styles du bureau
   - `assets/icons.js` : icônes des apps (SVG dessinés pour le site)
   - `assets/macos.js` : gestionnaire de fenêtres et applications
-- **Mobile** : `mobile-detect.js` charge l'interface iOS (`ios-*.js`, `ios-styles.css`).
+- **Mobile** : `mobile-detect.js` charge l'interface iOS (`assets/ios.css`, `assets/ios.js`).
 
 Les sections (`about.html`, `experiences.html`, `skills.html`, `projects.html`, `missions.html`, `pix.html`, `imagix.html`, `cv.html`, `contact.html`) restent des pages autonomes. Ouvertes dans une fenêtre du bureau, elles masquent leur propre barre de navigation (classe `in-mac`).
 
