@@ -1,57 +1,25 @@
 /* ════════════════════════════════════════════════════════════
-   mobile-detect.js — Détection device + chargement iOS
-   Chargé en premier dans index.html, injecte l'interface
-   iOS dynamiquement si appareil mobile détecté.
-   NE MODIFIE PAS le code macOS existant.
+   mobile-detect.js — sur téléphone (ou fenêtre < 768 px),
+   charge l'interface iOS (assets/ios.css + assets/ios.js)
+   à la place du bureau macOS.
 ════════════════════════════════════════════════════════════ */
 (function () {
   'use strict';
+  var isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || window.innerWidth < 768;
+  if (!isMobile) return;
 
-  var isMobile =
-    /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) ||
-    window.innerWidth < 768;
+  document.documentElement.classList.add('is-ios');
+  var css = document.createElement('link');
+  css.rel = 'stylesheet';
+  css.href = 'assets/ios.css';
+  document.head.appendChild(css);
 
-  if (!isMobile) return; /* Desktop → interface macOS inchangée */
-
-  /* ── Helpers de chargement ────────────────── */
-  function loadCSS(href) {
-    return new Promise(function (resolve) {
-      var link = document.createElement('link');
-      link.rel  = 'stylesheet';
-      link.href = href;
-      link.onload  = resolve;
-      link.onerror = resolve; /* fail silently */
-      document.head.appendChild(link);
-    });
-  }
-
-  function loadJS(src) {
-    return new Promise(function (resolve) {
-      var s = document.createElement('script');
-      s.src     = src;
-      s.onload  = resolve;
-      s.onerror = resolve;
-      document.head.appendChild(s);
-    });
-  }
-
-  /* ── Boot séquentiel ──────────────────────── */
   function boot() {
-    loadCSS('ios-styles.css')
-      .then(function () { return loadJS('ios-lockscreen.js'); })
-      .then(function () { return loadJS('ios-interface.js'); })
-      .then(function () {
-        if (typeof window.initIOSInterface === 'function') {
-          window.initIOSInterface();
-        }
-      });
+    var s = document.createElement('script');
+    s.src = 'assets/ios.js';
+    s.onload = function () { if (window.initIOS) window.initIOS(); };
+    document.body.appendChild(s);
   }
-
-  /* Attendre le DOM si nécessaire */
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', boot);
-  } else {
-    boot();
-  }
-
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
 })();
