@@ -4,15 +4,14 @@
    ============================================================ */
 
 /* --- Google Fonts (SF Pro substitutes) --- */
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900&family=Manrope:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap');
 
 /* ============================================================
    DESIGN TOKENS
    ============================================================ */
 :root {
   /* iOS Accent — remappé selon data-accent */
-  --accent:       #007AFF;
-  --accent-rgb:   0, 122, 255;
+  --accent:       #005CBF; /* #007AFF assombri : contraste 4,5:1 sur fond clair */
+  --accent-rgb:   0, 92, 191;
   --accent-dark:  #0A84FF;
   --accent-alt:   #5AC8FA;
 
@@ -88,8 +87,8 @@
   --sep-opaque:     #C6C6C8;
 
   --text-1: #000000;
-  --text-2: rgba(60, 60, 67, 0.60);
-  --text-3: rgba(60, 60, 67, 0.35);
+  --text-2: rgba(60, 60, 67, 0.82);
+  --text-3: rgba(60, 60, 67, 0.70);
   --text-4: rgba(60, 60, 67, 0.18);
 
   --overlay: rgba(0, 0, 0, 0.18);
@@ -122,8 +121,8 @@
   --sep-opaque:     #3A3A3C;
 
   --text-1: #FFFFFF;
-  --text-2: rgba(235, 235, 245, 0.60);
-  --text-3: rgba(235, 235, 245, 0.30);
+  --text-2: rgba(235, 235, 245, 0.75);
+  --text-3: rgba(235, 235, 245, 0.60);
   --text-4: rgba(235, 235, 245, 0.12);
 
   --overlay: rgba(0, 0, 0, 0.55);
@@ -3591,7 +3590,7 @@ h1, h2, h3, h4, h5, h6 { font-family: var(--font-display); font-weight: 700; lin
   justify-content: center;
   gap: 3px;
   text-decoration: none;
-  color: var(--text-3, #8E8E93);
+  color: var(--text-3, #6E6E73);
   font-size: 9.5px;
   font-weight: 500;
   letter-spacing: .2px;
@@ -3611,7 +3610,7 @@ h1, h2, h3, h4, h5, h6 { font-family: var(--font-display); font-weight: 700; lin
   background: none;
   border: none;
   cursor: pointer;
-  color: var(--text-3, #8E8E93);
+  color: var(--text-3, #6E6E73);
   font-size: 9.5px;
   font-weight: 500;
   letter-spacing: .2px;
@@ -3623,6 +3622,11 @@ h1, h2, h3, h4, h5, h6 { font-family: var(--font-display); font-weight: 700; lin
 #site-tabbar button:hover { color: var(--accent); }
 #site-tabbar button svg { width: 22px; height: 22px; }
 body:has(#site-tabbar) { padding-bottom: 68px; }
+/* Sur grand écran, la barre de navigation du haut suffit */
+@media (min-width: 861px) {
+  #site-tabbar { display: none; }
+  body:has(#site-tabbar) { padding-bottom: 0; }
+}
 [data-theme="dark"] #site-tabbar {
   background: rgba(28,28,30,.92);
 }
@@ -3653,3 +3657,7 @@ html.in-mac ::-webkit-scrollbar-thumb {
 html.in-mac ::-webkit-scrollbar-thumb:hover { background-color: rgba(128,128,128,.7); }
 html.in-mac .page-hero + .section,
 html.in-mac .page-hero + * + .section { padding-top: 1rem; }
+
+/* Photo de profil (À propos) */
+.info-avatar { overflow: hidden; }
+.info-photo { width: 100%; height: 100%; object-fit: cover; display: block; }

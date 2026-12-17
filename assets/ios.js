@@ -1,6 +1,6 @@
 /* ════════════════════════════════════════════════════════════
    iOS — interface mobile du portfolio de Reda Bouali
-   Chargé par mobile-detect.js sur téléphone (ou fenêtre < 768 px).
+   Chargé par mobile-detect.js sur téléphone (ou fenêtre < 900 px).
    Écran verrouillé, écran d'accueil (pages, widgets, Dock),
    Spotlight, Centre de contrôle, menu d'appui long, et apps :
    pages du portfolio, Photos, Fichiers, Safari, Mail, Réglages.
@@ -30,8 +30,7 @@
   /* ── Données ──────────────────────────────────────────────── */
   var LINKS = {
     github: 'https://github.com/redahfir',
-    linkedin: 'https://www.linkedin.com/in/reda-bouali-642252327',
-    burger: 'https://redahfir.github.io/best-burger/'
+    linkedin: 'https://www.linkedin.com/in/reda-bouali-642252327'
   };
   /* E-mail et téléphone : lus dans contact.html (seul endroit où ils sont écrits). */
   var PROFILE = { email: '', tel: '' };
@@ -49,20 +48,20 @@
   ];
   function img(path, name) { return { src: path, name: name }; }
   var ALBUMS = [
-    { id: 'opnsense', name: 'OPNsense', items: [img('schema-reseau-ap.png', 'Schéma réseau AP'), img('dhcp-relais.png', 'Relais DHCP'), img('opnsense-interne.png', 'Console OPNsense'),
-      img('opnsense/interne/dmz interne.PNG', 'Interne — DMZ'), img('opnsense/interne/emp interne.PNG', 'Interne — EMP'), img('opnsense/interne/inf interne.PNG', 'Interne — INF'), img('opnsense/interne/srv interne.PNG', 'Interne — SRV'),
-      img('opnsense/externe/wan externe.PNG', 'Externe — WAN'), img('opnsense/externe/dmz externe.PNG', 'Externe — DMZ'), img('opnsense/externe/sansfil externe.PNG', 'Externe — SANSFIL')] },
-    { id: 'glpi', name: 'GLPI', items: [img('glpi/acceuil-glpi.png', 'Accueil GLPI'), img('glpi/atm.png', 'Ordinateurs'), img('glpi/caisse-candy.png', 'Caisses et bornes'), img('glpi/deploy-glpi.bat.png', 'deploy-glpi.bat'), img('glpi/plugin-glpiinventory.png', 'Plugin GLPI Inventory'), img('glpi/clickup tache.jpeg', 'Tâche ClickUp')] },
-    { id: 'zabbix', name: 'Zabbix', items: [img('zabbix/hotes-zabbix-supervisé.png', 'Hôtes supervisés'), img('zabbix/deployzabbix.bat.png', 'deployzabbix.bat'), img('zabbix/script-pythonmysqlpart1.png', 'Script Python MySQL 1'), img('zabbix/script-pythonmysqlpart2.png', 'Script Python MySQL 2'), img('zabbix/installation clickup.jpeg', 'Installation (ClickUp)'), img('zabbix/configuration clickup.jpeg', 'Configuration (ClickUp)'), img('zabbix/deploiement clickup.jpeg', 'Déploiement (ClickUp)')] },
-    { id: 'aide', name: 'Aide utilisateurs', items: [img('aide-utilisateurs/vncviewer.png', 'VNC Viewer'), img('aide-utilisateurs/tache-assigné.png', 'Tâche assignée'), img("aide-utilisateurs/clickup vue d'ensemble.png", 'ClickUp — vue d’ensemble'), img('aide-utilisateurs/clickup caisse candy.jpeg', 'ClickUp — caisse Candy'), img('aide-utilisateurs/clcikup imprimantes atm.jpeg', 'ClickUp — imprimantes ATM'), img('aide-utilisateurs/clickup carte magritte.jpeg', 'ClickUp — carte Magritte'), img('aide-utilisateurs/magritte carte.jpeg', 'Carte Magritte'), img('aide-utilisateurs/caisseprobleme.jpg', 'Caisse en panne'), img('aide-utilisateurs/caissecandyenmarche.JPG', 'Caisse réparée')] },
-    { id: 'imagix', name: 'Imagix', items: [img('imagix-aerial.jpg', 'Imagix — vue aérienne'), img('imagix-building.jpg', 'Imagix — bâtiment'), img('imagix-logo.jpg', 'Logo Imagix')] }
+    { id: 'opnsense', name: 'OPNsense', items: [img('schema-reseau-ap.webp', 'Schéma réseau AP'), img('dhcp-relais.webp', 'Relais DHCP'), img('opnsense-interne.png', 'Console OPNsense'),
+      img('opnsense/interne/dmz interne.webp', 'Interne — DMZ'), img('opnsense/interne/emp interne.webp', 'Interne — EMP'), img('opnsense/interne/inf interne.webp', 'Interne — INF'), img('opnsense/interne/srv interne.webp', 'Interne — SRV'),
+      img('opnsense/externe/wan externe.webp', 'Externe — WAN'), img('opnsense/externe/dmz externe.webp', 'Externe — DMZ'), img('opnsense/externe/sansfil externe.webp', 'Externe — SANSFIL')] },
+    { id: 'glpi', name: 'GLPI', items: [img('glpi/acceuil-glpi.webp', 'Accueil GLPI'), img('glpi/atm.webp', 'Ordinateurs'), img('glpi/caisse-candy.webp', 'Caisses et bornes'), img('glpi/deploy-glpi.bat.png', 'deploy-glpi.bat'), img('glpi/plugin-glpiinventory.webp', 'Plugin GLPI Inventory'), img('glpi/clickup tache.webp', 'Tâche ClickUp')] },
+    { id: 'zabbix', name: 'Zabbix', items: [img('zabbix/hotes-zabbix-supervisé.webp', 'Hôtes supervisés'), img('zabbix/deployzabbix.bat.png', 'deployzabbix.bat'), img('zabbix/script-pythonmysqlpart1.webp', 'Script Python MySQL 1'), img('zabbix/script-pythonmysqlpart2.webp', 'Script Python MySQL 2'), img('zabbix/installation clickup.webp', 'Installation (ClickUp)'), img('zabbix/configuration clickup.webp', 'Configuration (ClickUp)'), img('zabbix/deploiement clickup.webp', 'Déploiement (ClickUp)')] },
+    { id: 'aide', name: 'Aide utilisateurs', items: [img('aide-utilisateurs/vncviewer.webp', 'VNC Viewer'), img('aide-utilisateurs/tache-assigné.webp', 'Tâche assignée'), img("aide-utilisateurs/clickup vue d'ensemble.webp", 'ClickUp — vue d’ensemble'), img('aide-utilisateurs/clickup caisse candy.webp', 'ClickUp — caisse Candy'), img('aide-utilisateurs/clcikup imprimantes atm.webp', 'ClickUp — imprimantes ATM'), img('aide-utilisateurs/clickup carte magritte.webp', 'ClickUp — carte Magritte'), img('aide-utilisateurs/magritte carte.webp', 'Carte Magritte'), img('aide-utilisateurs/caisseprobleme.webp', 'Caisse en panne'), img('aide-utilisateurs/caissecandyenmarche.webp', 'Caisse réparée')] },
+    { id: 'imagix', name: 'Imagix', items: [img('imagix-aerial.webp', 'Imagix — vue aérienne'), img('imagix-building.webp', 'Imagix — bâtiment'), img('imagix-logo.jpg', 'Logo Imagix')] }
   ];
 
   var APPS = {
     about: { name: 'À propos', icon: 'contacts', page: 'about.html', kw: 'profil qui suis-je parcours formation cnam licence ia bts reda bouali' },
     experiences: { name: 'Expériences', icon: 'calendar', page: 'experiences.html', kw: 'alternance resonances stage imagix parcours emploi' },
     skills: { name: 'Compétences', icon: 'skills', page: 'skills.html', kw: 'postgresql docker n8n reseau linux windows python cloud' },
-    projects: { name: 'Projets', icon: 'projects', page: 'projects.html', kw: 'airtable postgresql n8n docker caddy tailscale clever cloud best burger opnsense zabbix' },
+    projects: { name: 'Projets', icon: 'projects', page: 'projects.html', kw: 'airtable postgresql n8n docker caddy tailscale clever cloud opnsense zabbix' },
     missions: { name: 'Missions', icon: 'missions', page: 'missions.html', kw: 'e5 bts opnsense glpi zabbix aide utilisateurs dhcp pare-feu' },
     certs: { name: 'Certifications', icon: 'certs', page: 'pix.html', kw: 'pix anssi secnumacademie mooc' },
     imagix: { name: 'Imagix', icon: 'imagix', page: 'imagix.html', kw: 'cinema mons tournai huy belgique stage entreprise' },
@@ -70,7 +69,7 @@
     contact: { name: 'Contact', icon: 'contact', page: 'contact.html', kw: 'email telephone linkedin adresse appeler' },
     photos: { name: 'Photos', icon: 'photos', kw: 'images captures albums opnsense glpi zabbix' },
     files: { name: 'Fichiers', icon: 'files', kw: 'documents pdf cv e5 attestation' },
-    safari: { name: 'Safari', icon: 'safari', kw: 'web navigateur github linkedin best burger' },
+    safari: { name: 'Safari', icon: 'safari', kw: 'web navigateur github linkedin' },
     mail: { name: 'Mail', icon: 'mail', kw: 'ecrire message email contacter' },
     settings: { name: 'Réglages', icon: 'settings', kw: 'apparence sombre clair fond ecran informations' }
   };
@@ -85,7 +84,6 @@
     { t: 'BTS SIO SISR — diplôme obtenu', s: 'À propos', app: 'about' },
     { t: 'Airtable → PostgreSQL avec n8n', s: 'Projets', app: 'projects' },
     { t: 'Serveur Docker sécurisé (Caddy, Tailscale)', s: 'Projets', app: 'projects' },
-    { t: 'Best Burger — carte de fidélité', s: 'Projets', app: 'projects' },
     { t: 'Supervision Zabbix et GLPI', s: 'Missions', app: 'missions' },
     { t: 'Pare-feu OPNsense', s: 'Missions', app: 'missions' },
     { t: 'Stages chez Imagix (Belgique)', s: 'Imagix', app: 'imagix' }
@@ -215,7 +213,7 @@
       buildCC() +
       '<div class="ios-ctx"><div class="ios-ctx-bg"></div></div>' +
       buildLock() +
-      '<div class="ios-sb"><span class="ios-sb-time"></span><div class="ios-sb-right" aria-label="Centre de contrôle">' +
+      '<div class="ios-sb"><span class="ios-sb-time"></span><div class="ios-sb-right" role="button" aria-label="Centre de contrôle">' +
         '<svg width="18" height="12" viewBox="0 0 18 12"><rect x="0" y="8" width="3.2" height="4" rx="1"/><rect x="4.8" y="5.5" width="3.2" height="6.5" rx="1"/><rect x="9.6" y="3" width="3.2" height="9" rx="1"/><rect x="14.4" y="0" width="3.2" height="12" rx="1"/></svg>' +
         '<svg width="16" height="12" viewBox="0 0 16 12"><path d="M8 2.6c2.2 0 4.2.9 5.7 2.3l1.2-1.2A9.8 9.8 0 0 0 8 .9 9.8 9.8 0 0 0 1.1 3.7l1.2 1.2C3.8 3.5 5.8 2.6 8 2.6zm0 3.4c1.3 0 2.5.5 3.4 1.3l1.2-1.2A6.6 6.6 0 0 0 8 4.3a6.6 6.6 0 0 0-4.6 1.8l1.2 1.2C5.5 6.5 6.7 6 8 6zm0 3.3c-.5 0-1 .2-1.3.5L8 11.1l1.3-1.3c-.3-.3-.8-.5-1.3-.5z"/></svg>' +
         '<span class="ios-batt"><span class="ios-batt-body"></span><span class="ios-batt-cap"></span><span class="ios-batt-lvl"></span></span></div></div>' +
@@ -846,7 +844,6 @@
     { t: 'CV', u: 'cv.html', c: 'linear-gradient(135deg,#FF8A3D,#F0530F)', l: 'CV' },
     { t: 'GitHub', u: LINKS.github, c: '#24292F', l: 'GH', ext: true },
     { t: 'LinkedIn', u: LINKS.linkedin, c: '#0A66C2', l: 'in', ext: true },
-    { t: 'Best Burger', u: LINKS.burger, c: 'linear-gradient(135deg,#FF9F0A,#C93400)', l: '🍔' },
     { t: 'Contact', u: 'contact.html', c: 'linear-gradient(135deg,#5EEB78,#1DB43A)', l: '✆' }
   ];
   function buildSafari(v, opts) {
@@ -860,7 +857,7 @@
     var f = $('.sf-frame', v), start = $('.sf-body', v), url = $('.sf-url input', v), hist = [], pos = -1;
     function show(u, push) {
       if (!u) { f.style.display = 'none'; start.style.display = ''; url.value = ''; upd(); return; }
-      if (/^https?:/.test(u) && new URL(u).host !== location.host && u.indexOf('best-burger') < 0) { window.open(u, '_blank', 'noopener'); toast('Ouvert dans un nouvel onglet', '↗'); return; }
+      if (/^https?:/.test(u) && new URL(u).host !== location.host) { window.open(u, '_blank', 'noopener'); toast('Ouvert dans un nouvel onglet', '↗'); return; }
       start.style.display = 'none'; f.style.display = ''; f.src = u;
       if (push !== false) { hist = hist.slice(0, pos + 1); hist.push(u); pos = hist.length - 1; }
       url.value = u.replace(/^https?:\/\//, '').replace(/\/$/, ''); upd();

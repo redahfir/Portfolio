@@ -119,7 +119,7 @@ svg { display: block; }
 .mb-item.open, .mb-item:active { background: rgba(0,0,0,.12); }
 [data-theme="dark"] .mb-item.open { background: rgba(255,255,255,.2); }
 .mb-apple { padding: 0 12px 0 10px; }
-.mb-apple svg { width: 14px; height: 17px; fill: currentColor; margin-top: -2px; }
+.mb-apple svg { width: 22px; height: 18px; fill: currentColor; margin-top: -1px; }
 .mb-appname { font-weight: 700; }
 .mb-status { padding: 0 7px; gap: 5px; }
 .mb-status svg { height: 15px; width: auto; fill: currentColor; }
@@ -498,7 +498,7 @@ body.dragging, body.dragging * { cursor: default !important; }
 
 /* ── Démarrage & connexion ────────────────────────────────── */
 #boot { position: fixed; inset: 0; z-index: 99999; background: #000; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 56px; transition: opacity .5s; }
-#boot svg { width: 78px; height: 94px; fill: #fff; }
+#boot svg { width: 120px; height: 96px; fill: #fff; }
 #boot .bar { width: 170px; height: 5px; border-radius: 3px; background: rgba(255,255,255,.22); overflow: hidden; }
 #boot .bar i { display: block; height: 100%; width: 0; background: #fff; border-radius: 3px; transition: width .25s linear; }
 #boot.off, #login.off { opacity: 0; pointer-events: none; }
@@ -672,3 +672,8 @@ body.dragging, body.dragging * { cursor: default !important; }
 .win > .win-body { overflow: hidden; border-radius: 0 0 11px 11px; }
 .win.has-sidebar > .win-body { border-radius: 11px; }
 .win.zoomed > .win-body { border-radius: 0 0 11px 11px; }
+
+/* Photo de profil dans les avatars */
+.wg-profile .av img, #login .lg-av img, .set-hero .av img, .sb-user .av img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block; }
+.wg-profile .av, #login .lg-av, .set-hero .av, .sb-user .av { overflow: hidden; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
