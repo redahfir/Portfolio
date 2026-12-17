@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<title>CV — Reda Bouali</title>
+<!--
+  Source du CV PDF (docs/CV REDA BOUALI.pdf, copié aussi à la racine).
+  Pour régénérer le PDF : ouvrir ce fichier dans Chrome/Chromium et
+  « Imprimer → Enregistrer au format PDF » (A4, sans marges), ou avec
+  Playwright : page.pdf({ format: 'A4', printBackground: true }).
+-->
+<style>
+  @font-face { font-family: Inter; src: url(../assets/fonts/inter-latin.woff2) format('woff2'); font-weight: 300 900; }
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 210mm; height: 297mm; overflow: hidden; }
+  body { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 8.6pt; line-height: 1.3; color: #1f2733; display: grid; grid-template-columns: 68mm 1fr; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  aside { background: #142a4c; color: #e8eef8; padding: 9mm 6.5mm 8mm; }
+  main { padding: 8mm 9mm 6mm 8.5mm; }
+  .photo { width: 36mm; height: 36mm; border-radius: 50%; overflow: hidden; margin: 0 auto 8mm; border: 2.5px solid #5aa9f0; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  aside h2 { font-size: 9.2pt; letter-spacing: 1.6pt; font-weight: 800; text-transform: uppercase; padding-bottom: 2mm; border-bottom: 1px solid rgba(255,255,255,.28); margin: 6mm 0 3mm; }
+  aside h2:first-of-type { margin-top: 0; }
+  .c { display: flex; gap: 2.6mm; align-items: flex-start; margin-bottom: 1.6mm; font-size: 8.2pt; }
+  .c svg { width: 3.3mm; height: 3.3mm; flex: none; margin-top: .3mm; fill: #8fc3f5; }
+  .lang { display: flex; justify-content: space-between; margin-bottom: 1.5mm; font-size: 8.2pt; }
+  .lang b { font-weight: 500; color: #fff; }
+  .cert { margin-bottom: 2.4mm; font-size: 8.2pt; }
+  .cert small { display: block; color: #aebfd8; font-size: 7.2pt; }
+  aside ul { list-style: none; }
+  aside li { margin-bottom: 1.6mm; font-size: 8.2pt; }
+  h1 { font-size: 27pt; font-weight: 800; letter-spacing: 1.5pt; color: #142a4c; line-height: 1; }
+  .role { color: #1a73d9; font-weight: 600; font-size: 10.5pt; margin: 2mm 0 2.5mm; }
+  .sum { color: #3a4452; margin-bottom: 3.5mm; }
+  main h2 { font-size: 9.6pt; letter-spacing: 1.4pt; font-weight: 800; color: #142a4c; text-transform: uppercase; display: flex; align-items: center; gap: 3mm; margin: 3.8mm 0 2.2mm; }
+  main h2::after { content: ""; flex: 1; height: 1px; background: #c9d6e8; }
+  .job { margin-bottom: 2.3mm; }
+  .jh { display: flex; justify-content: space-between; gap: 4mm; font-weight: 700; color: #142a4c; font-size: 8.8pt; }
+  .jh span { color: #1a73d9; font-weight: 600; font-size: 7.8pt; white-space: nowrap; }
+  .org { font-style: italic; color: #5b6676; font-size: 8pt; margin-bottom: .8mm; }
+  .job ul { padding-left: 4.2mm; }
+  .job li { margin-bottom: .6mm; }
+  .job li::marker { color: #1a73d9; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.4mm 6mm; }
+  .grid b { display: block; color: #142a4c; font-size: 8.4pt; }
+  .grid p { color: #3a4452; font-size: 8.1pt; }
+</style>
+</head>
+<body>
+<aside>
+  <div class="photo"><img src="cv-photo.jpg" alt=""></div>
+
+  <h2>Contact</h2>
+  <div class="c"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>+33 (0)6 52 22 41 27</div>
+  <div class="c"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zm9 7 8-5H4zm-8 5h16V9l-8 5-8-5z"/></svg>reda.bouali59@gmail.com</div>
+  <div class="c"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 5.2-7 13-7 13S5 14.2 5 9a7 7 0 0 1 7-7zm0 4.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"/></svg>Saint-Amand-les-Eaux (59)</div>
+  <div class="c"><svg viewBox="0 0 24 24"><path d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11v7h-2v-2H7v2H5zm2.2 0h9.6l-1-3H8.2zM7.5 12.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm9 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>Permis B, véhiculé</div>
+  <div class="c"><svg viewBox="0 0 24 24"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm3 7v8h2.6v-8zm1.3-4a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM11 10v8h2.6v-4.2c0-1.1.4-1.9 1.5-1.9s1.3.9 1.3 2V18H19v-4.8c0-2.4-1.3-3.4-3-3.4-1.3 0-2 .6-2.4 1.2V10z"/></svg>linkedin.com/in/reda-bouali-642252327</div>
+  <div class="c"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.2-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.5.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>github.com/redahfir</div>
+
+  <h2>Langues</h2>
+  <div class="lang">Français<b>Langue maternelle</b></div>
+  <div class="lang">Anglais<b>C1</b></div>
+  <div class="lang">Arabe dialectal<b>C2</b></div>
+  <div class="lang">Arabe littéraire<b>B2</b></div>
+
+  <h2>Certifications</h2>
+  <div class="cert">Certification Pix<small>Mars 2026</small></div>
+  <div class="cert">MOOC SecNumacadémie (ANSSI)<small>Mars 2025 · 100 % à chaque module</small></div>
+
+  <h2>Savoir-être</h2>
+  <ul>
+    <li>Rigueur et sens du détail</li>
+    <li>Esprit d’analyse</li>
+    <li>Curiosité et veille technologique</li>
+    <li>Autonomie, apprentissage rapide</li>
+    <li>Sens des responsabilités</li>
+  </ul>
+
+  <h2>Centres d’intérêt</h2>
+  <ul>
+    <li>Sport : boxe, football, tennis, natation</li>
+    <li>Développement web et apps</li>
+    <li>Voyages, lecture, cuisine</li>
+    <li>Tech et gaming</li>
+  </ul>
+</aside>
+
+<main>
+  <h1>REDA BOUALI</h1>
+  <div class="role">Alternant IT · L3 Informatique option IA (Cnam)</div>
+  <p class="sum">Titulaire d’un BTS SIO SISR, je travaille en alternance sur les données, l’hébergement et l’automatisation (PostgreSQL, n8n, Docker, cloud). Objectif : me spécialiser en cybersécurité et en intelligence artificielle.</p>
+
+  <h2>Expérience</h2>
+  <div class="job">
+    <div class="jh">Alternant IT — Données, cloud &amp; automatisation<span>Depuis sept. 2026</span></div>
+    <div class="org">Resonances</div>
+    <ul>
+      <li>Synchronisation Airtable → PostgreSQL avec n8n : PostgreSQL en miroir de lecture, mis à jour automatiquement (upsert, JSONB)</li>
+      <li>Script Python de copie et tests de charge : 17 tables (~336 000 lignes), ~1 400 recherches/s à 20 utilisateurs</li>
+      <li>Étude comparative de bases (Airtable, Baserow, PostgreSQL, MySQL, MariaDB, SQL Server)</li>
+      <li>Serveur Ubuntu 24.04 + Docker Compose (PostgreSQL, n8n, pgAdmin), HTTPS via Caddy, accès distant Tailscale</li>
+      <li>PostgreSQL managé sur Clever Cloud : documentation, inventaire en lecture seule, plan d’archivage de grosses tables</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="jh">Stage — Administration systèmes, réseaux &amp; supervision<span>Janv. – févr. 2026 · 6 sem.</span></div>
+    <div class="org">Imagix (cinémas) — Mons, Belgique</div>
+    <ul>
+      <li>Supervision centralisée Zabbix de ~400 postes sur 3 sites (agents, templates, déclencheurs, tableaux de bord)</li>
+      <li>Scripts Python / MySQL d’automatisation ; pipeline Zabbix → n8n → Power BI</li>
+      <li>Inventaire du parc avec GLPI (382 équipements) ; suivi des tâches sur ClickUp ; support N1/N2</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="jh">Stage — Technicien infrastructure &amp; réseau<span>Mai – juin 2025 · 1 mois</span></div>
+    <div class="org">Imagix (cinémas) — Mons, Belgique</div>
+    <ul>
+      <li>Routeurs, sous-réseaux et VLAN ; pare-feux et droits utilisateurs ; DMZ ; mise en place d’un serveur GLPI</li>
+    </ul>
+  </div>
+
+  <h2>Formation</h2>
+  <div class="job">
+    <div class="jh">Licence 3 Informatique — option Intelligence Artificielle<span>2026 – 2027</span></div>
+    <div class="org">Cnam, Lille — en alternance</div>
+  </div>
+  <div class="job">
+    <div class="jh">BTS SIO option SISR — diplôme obtenu<span>2024 – 2026</span></div>
+    <div class="org">Lycée Henri Wallon, Valenciennes — Solutions d’infrastructure, systèmes et réseaux</div>
+  </div>
+  <div class="job">
+    <div class="jh">Baccalauréat général, mention assez bien<span>2023</span></div>
+    <div class="org">Lycée Ernest Couteaux, Saint-Amand-les-Eaux — Sciences de l’ingénieur, maths, SVT</div>
+  </div>
+
+  <h2>Compétences techniques</h2>
+  <div class="grid">
+    <div><b>Données</b><p>PostgreSQL (SQL, JSONB, SSL), MySQL/MariaDB, Airtable API, tests de charge</p></div>
+    <div><b>Cloud &amp; automatisation</b><p>Docker Compose, n8n, Caddy/TLS, Tailscale, Clever Cloud, notions Kubernetes</p></div>
+    <div><b>Systèmes</b><p>Linux Debian/Ubuntu, Windows Server, Active Directory, GPO, OpenLDAP</p></div>
+    <div><b>Réseaux &amp; sécurité</b><p>VLAN, routage, DMZ, OPNsense, VPN, DNS/DHCP, Wireshark, Nmap</p></div>
+    <div><b>Supervision &amp; parc</b><p>Zabbix, GLPI, OCS Inventory, Power BI</p></div>
+    <div><b>Code</b><p>Python, Bash, PowerShell, SQL, PHP, HTML/CSS/JS, Git/GitHub</p></div>
+  </div>
+
+  <h2>Projets</h2>
+  <div class="grid">
+    <div><b>Portfolio interactif macOS / iOS</b><p>Bureau macOS et interface iPhone en JavaScript pur : fenêtres, Dock, Finder, Terminal</p></div>
+    <div><b>Annuaires AD &amp; OpenLDAP</b><p>Active Directory sous Windows Server, OpenLDAP sous Debian : OU, groupes, GPO</p></div>
+    <div><b>Infrastructure GSB (BTS)</b><p>Deux pare-feux OPNsense, filtrage par zone, relais DHCP</p></div>
+    <div><b>Supervision &amp; inventaire</b><p>Zabbix et GLPI déployés par GPO et scripts .bat</p></div>
+  </div>
+</main>
+</body>
+</html>

@@ -2,15 +2,31 @@
 <html lang="fr" data-theme="light" data-accent="indigo" data-size="md" data-font="sf">
 <head>
   <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Présentation de l'entreprise Imagix — cinéma belge — stage de Reda Bouali BTS SIO SISR.">
+  <link rel="canonical" href="https://redahfir.github.io/Portfolio/imagix.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Reda Bouali — Portfolio">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:url" content="https://redahfir.github.io/Portfolio/imagix.html">
+  <meta property="og:title" content="Imagix | Reda Bouali — Portfolio">
+  <meta property="og:description" content="Présentation de l&#x27;entreprise Imagix — cinéma belge — stage de Reda Bouali BTS SIO SISR.">
+  <meta property="og:image" content="https://redahfir.github.io/Portfolio/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Reda Bouali, alternant IT et étudiant en L3 Informatique option IA">
+  <meta name="twitter:card" content="summary_large_image">
   <title>Imagix | Reda Bouali — Portfolio</title>
   <script>
     (function(){var t=localStorage.getItem('theme')||'light',a=localStorage.getItem('accent')||'indigo',s=localStorage.getItem('size')||'md',f=localStorage.getItem('font')||'sf',r=document.documentElement;r.setAttribute('data-theme',t);r.setAttribute('data-accent',a);r.setAttribute('data-size',s);r.setAttribute('data-font',f);try{if(window.top!==window.self&&window.parent.__MACOS__)r.classList.add('in-mac');}catch(e){}})();
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
   <link rel="stylesheet" href="style.css">
   <style>
 
@@ -74,7 +90,7 @@
     [data-theme="light"] .ix-stat { background:#fff; border:1px solid rgba(0,0,0,.07); box-shadow:0 2px 8px rgba(0,0,0,.05); }
     [data-theme="dark"]  .ix-stat { background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.08); }
     .ix-stat-n { font-size:1.75rem; font-weight:800; color:#C0392B; line-height:1; margin-bottom:.2rem; }
-    .ix-stat-l { font-size:.7rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; opacity:.45; }
+    .ix-stat-l { font-size:.7rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; opacity:.72; }
 
     /* ── Cards ──────────────────────────────────────────── */
     .ix-grid { display:grid; gap:1.1rem; }
@@ -125,7 +141,7 @@
     .ix-soc { display:inline-flex; align-items:center; gap:.4rem; padding:.42rem .95rem; border-radius:999px; font-size:.78rem; font-weight:600; text-decoration:none; transition:opacity .14s, transform .1s; border:none; cursor:pointer; }
     .ix-soc:hover { opacity:.78; transform:translateY(-1px); }
     .ix-soc.web { background:#C0392B; color:#fff; }
-    .ix-soc.fb  { background:#1877F2; color:#fff; }
+    .ix-soc.fb  { background:#0866FF; color:#fff; }
     .ix-soc.ig  { background:linear-gradient(135deg,#F58529,#DD2A7B,#8134AF); color:#fff; }
     .ix-soc.li  { background:#0077B5; color:#fff; }
 
@@ -168,7 +184,7 @@
   </div>
 </nav>
 
-<aside id="settings-panel" class="settings-panel" aria-hidden="true">
+<aside id="settings-panel" class="settings-panel" aria-hidden="true" inert>
   <div class="settings-header">
     <span class="settings-title">Apparence</span>
     <button id="settings-close" class="settings-close">✕</button>
@@ -205,7 +221,7 @@
 
     <!-- ── Hero banner ── -->
     <div class="ix-hero">
-      <img src="imagix-building.jpg" alt="Façade cinéma Imagix"
+      <img src="imagix-building.webp" alt="Façade cinéma Imagix"
            onerror="this.style.opacity='0'">
       <div class="ix-hero-overlay">
         <div class="ix-hero-title-row">
@@ -237,7 +253,7 @@
         </div>
         <!-- Vue aérienne intégrée dans la rubrique -->
         <div class="ix-who-img" data-lb="0">
-          <img src="imagix-aerial.jpg" alt="Vue aérienne du site Imagix"
+          <img src="imagix-aerial.webp" alt="Vue aérienne du site Imagix" loading="lazy" decoding="async"
                onerror="this.parentElement.style.display='none'">
           <div class="ix-photo-cap">Vue aérienne — Site Imagix Tournai</div>
         </div>
@@ -329,7 +345,7 @@
 
   <!-- Lightbox (1 seule photo — pas de nav prev/next) -->
   <div id="ix-lb">
-    <button id="ixlb-x">&times;</button>
+    <button id="ixlb-x" aria-label="Fermer">&times;</button>
     <img id="ixlb-img" src="" alt="">
     <div id="ixlb-cap"></div>
   </div>

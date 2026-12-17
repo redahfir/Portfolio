@@ -2,15 +2,31 @@
 <html lang="fr" data-theme="light" data-accent="indigo" data-size="md" data-font="sf">
 <head>
   <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="CV de Reda Bouali — alternant IT, L3 Informatique option IA. Télécharger le curriculum vitae.">
+  <link rel="canonical" href="https://redahfir.github.io/Portfolio/cv.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Reda Bouali — Portfolio">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:url" content="https://redahfir.github.io/Portfolio/cv.html">
+  <meta property="og:title" content="CV | Reda Bouali — Portfolio">
+  <meta property="og:description" content="CV de Reda Bouali — alternant IT, L3 Informatique option IA. Télécharger le curriculum vitae.">
+  <meta property="og:image" content="https://redahfir.github.io/Portfolio/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Reda Bouali, alternant IT et étudiant en L3 Informatique option IA">
+  <meta name="twitter:card" content="summary_large_image">
   <title>CV | Reda Bouali — Portfolio</title>
   <script>
     (function(){var t=localStorage.getItem('theme')||'light',a=localStorage.getItem('accent')||'indigo',s=localStorage.getItem('size')||'md',f=localStorage.getItem('font')||'sf',r=document.documentElement;r.setAttribute('data-theme',t);r.setAttribute('data-accent',a);r.setAttribute('data-size',s);r.setAttribute('data-font',f);try{if(window.top!==window.self&&window.parent.__MACOS__)r.classList.add('in-mac');}catch(e){}})();
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -43,7 +59,7 @@
   </div>
 </nav>
 
-<aside id="settings-panel" class="settings-panel" aria-hidden="true">
+<aside id="settings-panel" class="settings-panel" aria-hidden="true" inert>
   <div class="settings-header">
     <span class="settings-title">Apparence</span>
     <button id="settings-close" class="settings-close">✕</button>

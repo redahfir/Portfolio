@@ -7,7 +7,7 @@
 (function () {
   'use strict';
 
-  var isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || window.innerWidth < 768;
+  var isMobile = window.__IS_MOBILE__ === true;
   if (isMobile) {
     ['boot', 'login'].forEach(function (id) { var e = document.getElementById(id); if (e) e.remove(); });
     return;
@@ -53,13 +53,13 @@
 
   function img(path, name) { return { type: 'image', name: name || path.split('/').pop(), src: path }; }
   var ALBUMS = {
-    opnsense: { name: 'OPNsense', items: [img('schema-reseau-ap.png', 'Schéma réseau AP.png'), img('dhcp-relais.png', 'Relais DHCP.png'), img('opnsense-interne.png', 'Console OPNsense.png'),
-      img('opnsense/interne/dmz interne.PNG', 'Interne — DMZ.png'), img('opnsense/interne/emp interne.PNG', 'Interne — EMP.png'), img('opnsense/interne/inf interne.PNG', 'Interne — INF.png'), img('opnsense/interne/srv interne.PNG', 'Interne — SRV.png'),
-      img('opnsense/externe/wan externe.PNG', 'Externe — WAN.png'), img('opnsense/externe/dmz externe.PNG', 'Externe — DMZ.png'), img('opnsense/externe/sansfil externe.PNG', 'Externe — SANSFIL.png')] },
-    glpi: { name: 'GLPI', items: [img('glpi/acceuil-glpi.png', 'Accueil GLPI.png'), img('glpi/atm.png', 'Ordinateurs.png'), img('glpi/caisse-candy.png', 'Caisses et bornes.png'), img('glpi/deploy-glpi.bat.png', 'deploy-glpi.bat.png'), img('glpi/plugin-glpiinventory.png', 'Plugin GLPI Inventory.png'), img('glpi/clickup tache.jpeg', 'Tâche ClickUp.jpeg')] },
-    zabbix: { name: 'Zabbix', items: [img('zabbix/hotes-zabbix-supervisé.png', 'Hôtes supervisés.png'), img('zabbix/deployzabbix.bat.png', 'deployzabbix.bat.png'), img('zabbix/script-pythonmysqlpart1.png', 'Script Python MySQL 1.png'), img('zabbix/script-pythonmysqlpart2.png', 'Script Python MySQL 2.png'), img('zabbix/installation clickup.jpeg', 'Installation (ClickUp).jpeg'), img('zabbix/configuration clickup.jpeg', 'Configuration (ClickUp).jpeg'), img('zabbix/deploiement clickup.jpeg', 'Déploiement (ClickUp).jpeg')] },
-    aide: { name: 'Aide utilisateurs', items: [img('aide-utilisateurs/vncviewer.png', 'VNC Viewer.png'), img('aide-utilisateurs/tache-assigné.png', 'Tâche assignée.png'), img("aide-utilisateurs/clickup vue d'ensemble.png", 'ClickUp — vue d’ensemble.png'), img('aide-utilisateurs/clickup caisse candy.jpeg', 'ClickUp — caisse Candy.jpeg'), img('aide-utilisateurs/clcikup imprimantes atm.jpeg', 'ClickUp — imprimantes ATM.jpeg'), img('aide-utilisateurs/clickup carte magritte.jpeg', 'ClickUp — carte Magritte.jpeg'), img('aide-utilisateurs/magritte carte.jpeg', 'Carte Magritte.jpeg'), img('aide-utilisateurs/caisseprobleme.jpg', 'Caisse en panne.jpg'), img('aide-utilisateurs/caissecandyenmarche.JPG', 'Caisse réparée.jpg')] },
-    imagix: { name: 'Imagix', items: [img('imagix-aerial.jpg', 'Imagix — vue aérienne.jpg'), img('imagix-building.jpg', 'Imagix — bâtiment.jpg'), img('imagix-logo.jpg', 'Logo Imagix.jpg')] }
+    opnsense: { name: 'OPNsense', items: [img('schema-reseau-ap.webp', 'Schéma réseau AP.png'), img('dhcp-relais.webp', 'Relais DHCP.png'), img('opnsense-interne.png', 'Console OPNsense.png'),
+      img('opnsense/interne/dmz interne.webp', 'Interne — DMZ.png'), img('opnsense/interne/emp interne.webp', 'Interne — EMP.png'), img('opnsense/interne/inf interne.webp', 'Interne — INF.png'), img('opnsense/interne/srv interne.webp', 'Interne — SRV.png'),
+      img('opnsense/externe/wan externe.webp', 'Externe — WAN.png'), img('opnsense/externe/dmz externe.webp', 'Externe — DMZ.png'), img('opnsense/externe/sansfil externe.webp', 'Externe — SANSFIL.png')] },
+    glpi: { name: 'GLPI', items: [img('glpi/acceuil-glpi.webp', 'Accueil GLPI.png'), img('glpi/atm.webp', 'Ordinateurs.png'), img('glpi/caisse-candy.webp', 'Caisses et bornes.png'), img('glpi/deploy-glpi.bat.png', 'deploy-glpi.bat.png'), img('glpi/plugin-glpiinventory.webp', 'Plugin GLPI Inventory.png'), img('glpi/clickup tache.webp', 'Tâche ClickUp.jpeg')] },
+    zabbix: { name: 'Zabbix', items: [img('zabbix/hotes-zabbix-supervisé.webp', 'Hôtes supervisés.png'), img('zabbix/deployzabbix.bat.png', 'deployzabbix.bat.png'), img('zabbix/script-pythonmysqlpart1.webp', 'Script Python MySQL 1.png'), img('zabbix/script-pythonmysqlpart2.webp', 'Script Python MySQL 2.png'), img('zabbix/installation clickup.webp', 'Installation (ClickUp).jpeg'), img('zabbix/configuration clickup.webp', 'Configuration (ClickUp).jpeg'), img('zabbix/deploiement clickup.webp', 'Déploiement (ClickUp).jpeg')] },
+    aide: { name: 'Aide utilisateurs', items: [img('aide-utilisateurs/vncviewer.webp', 'VNC Viewer.png'), img('aide-utilisateurs/tache-assigné.webp', 'Tâche assignée.png'), img("aide-utilisateurs/clickup vue d'ensemble.webp", 'ClickUp — vue d’ensemble.png'), img('aide-utilisateurs/clickup caisse candy.webp', 'ClickUp — caisse Candy.jpeg'), img('aide-utilisateurs/clcikup imprimantes atm.webp', 'ClickUp — imprimantes ATM.jpeg'), img('aide-utilisateurs/clickup carte magritte.webp', 'ClickUp — carte Magritte.jpeg'), img('aide-utilisateurs/magritte carte.webp', 'Carte Magritte.jpeg'), img('aide-utilisateurs/caisseprobleme.webp', 'Caisse en panne.jpg'), img('aide-utilisateurs/caissecandyenmarche.webp', 'Caisse réparée.jpg')] },
+    imagix: { name: 'Imagix', items: [img('imagix-aerial.webp', 'Imagix — vue aérienne.jpg'), img('imagix-building.webp', 'Imagix — bâtiment.jpg'), img('imagix-logo.jpg', 'Logo Imagix.jpg')] }
   };
   var ALBUM_ORDER = ['opnsense', 'glpi', 'zabbix', 'aide', 'imagix'];
 
@@ -72,7 +72,7 @@
     about: { name: 'À propos', icon: 'contacts', page: 'about.html', kw: 'profil qui suis-je parcours formation cnam licence ia bts' },
     experiences: { name: 'Expériences', icon: 'calendar', page: 'experiences.html', kw: 'alternance resonances stage imagix parcours emploi' },
     skills: { name: 'Compétences', icon: 'skills', page: 'skills.html', kw: 'postgresql docker n8n reseau linux windows python cloud' },
-    projects: { name: 'Projets', icon: 'projects', page: 'projects.html', kw: 'airtable postgresql n8n docker caddy tailscale clever cloud best burger opnsense zabbix' },
+    projects: { name: 'Projets', icon: 'projects', page: 'projects.html', kw: 'airtable postgresql n8n docker caddy tailscale clever cloud opnsense zabbix' },
     missions: { name: 'Missions', icon: 'missions', page: 'missions.html', kw: 'e5 bts opnsense glpi zabbix aide utilisateurs dhcp pare-feu' },
     certs: { name: 'Certifications', icon: 'certs', page: 'pix.html', kw: 'pix anssi secnumacademie mooc' },
     imagix: { name: 'Imagix', icon: 'imagix', page: 'imagix.html', kw: 'cinema mons tournai huy belgique stage entreprise' },
@@ -755,7 +755,6 @@
     { t: 'Missions', u: 'missions.html', c: 'linear-gradient(135deg,#00C7BE,#007AFF)', l: '📋' },
     { t: 'LinkedIn', u: PROFILE.linkedin, c: '#0A66C2', l: 'in' },
     { t: 'GitHub', u: PROFILE.github, c: '#1f2328', l: 'GH' },
-    { t: 'Best Burger', u: 'https://redahfir.github.io/best-burger/', c: 'linear-gradient(135deg,#FF9F0A,#C93400)', l: '🍔' },
     { t: 'Cnam', u: 'https://www.cnam.fr', c: '#C1002A', l: 'C' },
     { t: 'Imagix', u: 'https://www.imagix.be', c: '#111', l: 'iX' },
     { t: 'SecNumacadémie', u: 'https://secnumacademie.gouv.fr', c: '#000091', l: '🛡' }
@@ -861,7 +860,7 @@
         var s = [['Données', 'PostgreSQL · Airtable · MySQL · benchmark'], ['Cloud/DevOps', 'Docker · Caddy · Tailscale · Clever Cloud · n8n'], ['Systèmes', 'Linux Debian/Ubuntu · Windows Server · AD · GPO'], ['Réseau', 'OPNsense · VLAN · DHCP · VPN · DMZ'], ['Supervision', 'Zabbix · GLPI'], ['Code', 'Python · Bash · PowerShell · HTML/CSS/JS']];
         return s.map(function (x) { return '  <span class="y">' + x[0].padEnd(13) + '</span>' + x[1]; }).join('\n');
       },
-      projects: function () { return ['  <span class="g">●</span> Synchronisation Airtable → PostgreSQL (n8n)', '  <span class="g">●</span> Serveur Docker sécurisé (Caddy HTTPS, Tailscale)', '  <span class="g">●</span> PostgreSQL managé sur Clever Cloud', '  <span class="g">●</span> Comparatif &amp; benchmark de bases de données', '  <span class="g">●</span> Carte de fidélité Best Burger (Node.js, Google Wallet)', '  <span class="g">●</span> Supervision Zabbix · GLPI · OPNsense (BTS)', '', '<span class="d">→ open projets</span>'].join('\n'); },
+      projects: function () { return ['  <span class="g">●</span> Synchronisation Airtable → PostgreSQL (n8n)', '  <span class="g">●</span> Serveur Docker sécurisé (Caddy HTTPS, Tailscale)', '  <span class="g">●</span> PostgreSQL managé sur Clever Cloud', '  <span class="g">●</span> Comparatif &amp; benchmark de bases de données', '  <span class="g">●</span> Supervision Zabbix · GLPI · OPNsense (BTS)', '', '<span class="d">→ open projets</span>'].join('\n'); },
       contact: function () { return '  ✉  ' + esc(PROFILE.email || 'voir « open contact »') + '\n  ☎  ' + PROFILE.phone + '\n  in ' + PROFILE.linkedin; },
       neofetch: function () {
         var art = ['<span class="b">  ____  ____  </span>', '<span class="b"> |  _ \\| __ ) </span>', '<span class="b"> | |_) |  _ \\ </span>', '<span class="b"> |  _ &lt;| |_) |</span>', '<span class="b"> |_| \\_\\____/ </span>', '<span class="b">              </span>', '<span class="b">              </span>', '<span class="b">              </span>'];
@@ -928,7 +927,7 @@
     win.kind = 'settings';
     settingsWin = win; win.onClose = function () { settingsWin = null; };
     win.sidebar.innerHTML = '<label class="tb-search" style="width:100%;margin:2px 0 6px">' + I.pict('search', '') + '<input type="text" placeholder="Rechercher" aria-label="Rechercher"></label>' +
-      '<div class="sb-user"><div class="av">RB</div><div><b>Reda Bouali</b><small>Profil</small></div></div>' +
+      '<div class="sb-user"><div class="av"><img src="assets/reda.jpg" alt=""></div><div><b>Reda Bouali</b><small>Profil</small></div></div>' +
       SET_PANES.map(function (p) { return '<div class="sb-item" data-p="' + p[0] + '">' + p[2] + '<span>' + p[1] + '</span></div>'; }).join('');
     win.toolbar.innerHTML = '<button class="tb-btn nav-back" disabled>' + I.pict('back', '') + '</button><button class="tb-btn nav-fwd" disabled>' + I.pict('fwd', '') + '</button><div class="tb-title"></div>';
     win.tbTitle = $('.tb-title', win.toolbar);
@@ -950,8 +949,8 @@
     $$('.sb-item', win.sidebar).forEach(function (s) { s.classList.toggle('sel', s.dataset.p === p); s.classList.toggle('focus', s.dataset.p === p); });
     var html = '';
     if (p === 'general') {
-      html = '<div class="set-hero"><div class="av">RB</div><b>Reda Bouali</b><span>Alternant IT · L3 Informatique option IA</span></div>' +
-        '<div class="set-group"><div class="set-row"><div class="k">Nom</div><div>Reda Bouali</div></div><div class="set-row"><div class="k">Poste</div><div>Alternant IT — Resonances</div></div><div class="set-row"><div class="k">Formation</div><div>L3 Informatique option IA — Cnam</div></div><div class="set-row"><div class="k">Diplôme</div><div>BTS SIO SISR (obtenu en 2026)</div></div><div class="set-row"><div class="k">Langues</div><div>Français, arabe</div></div></div>' +
+      html = '<div class="set-hero"><div class="av"><img src="assets/reda.jpg" alt=""></div><b>Reda Bouali</b><span>Alternant IT · L3 Informatique option IA</span></div>' +
+        '<div class="set-group"><div class="set-row"><div class="k">Nom</div><div>Reda Bouali</div></div><div class="set-row"><div class="k">Poste</div><div>Alternant IT — Resonances</div></div><div class="set-row"><div class="k">Formation</div><div>L3 Informatique option IA — Cnam</div></div><div class="set-row"><div class="k">Diplôme</div><div>BTS SIO SISR (obtenu en 2026)</div></div><div class="set-row"><div class="k">Langues</div><div>Français, anglais (C1), arabe</div></div></div>' +
         '<div class="set-group"><div class="set-row"><div class="k">Mise à jour de logiciels<small>Portfolio 26.2 — décembre 2026</small></div><div style="color:var(--text-2)">À jour</div></div><div class="set-row"><div class="k">À propos de ce Mac</div><button class="mac-btn act-about">Ouvrir…</button></div></div>';
     } else if (p === 'appearance') {
       var mode = store.get('mac-theme', 'light'), acc = store.get('mac-accent', 'blue');
@@ -1122,7 +1121,7 @@
   function buildMenubar() {
     var left = $('#mb-left'); if (!left) return;
     left.innerHTML = '';
-    var apple = h('<div class="mb-item mb-apple" aria-label="Menu Apple" role="button">' + I.APPLE + '</div>');
+    var apple = h('<div class="mb-item mb-apple" aria-label="Menu principal" role="button">' + I.APPLE + '</div>');
     left.appendChild(apple);
     bindMenuTitle(apple, appleMenu);
     menusFor(activeApp).forEach(function (m, i) {
@@ -1227,8 +1226,7 @@
     { id: 'hd', item: { type: 'disk', name: 'Macintosh HD', key: 'hd' } },
     { id: 'cv', item: DOCS.cv },
     { id: 'portfolio', item: folder('Portfolio', 'portfolio') },
-    { id: 'missions', item: folder('Missions BTS', 'missionsfs') },
-    { id: 'e5', item: DOCS.e5 }
+    { id: 'missions', item: folder('Missions BTS', 'missionsfs') } /* le tableau E5 est rangé dans ce dossier */
   ];
   var userFolders = 0;
   function deskDefaultPos(i) { var W = window.innerWidth; var perCol = Math.max(1, Math.floor((window.innerHeight - 140) / 104)); return { x: W - 104 - Math.floor(i / perCol) * 100, y: 14 + (i % perCol) * 104 }; }
@@ -1408,6 +1406,14 @@
     fill(br); fill(vol);
     document.addEventListener('pointerdown', function (e) { if (!e.target.closest('.panel') && !e.target.closest('[data-panel]')) hidePanels(); });
     $$('[data-panel]').forEach(function (b) { b.addEventListener('pointerdown', function (e) { e.stopPropagation(); togglePanel(b.dataset.panel, b); }); });
+    /* Clavier : Entrée / Espace sur les icônes de la barre de menus */
+    $$('[data-panel], #sp-btn').forEach(function (b) {
+      b.addEventListener('keydown', function (e) {
+        if (e.key !== 'Enter' && e.key !== ' ') return;
+        e.preventDefault();
+        b.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true }));
+      });
+    });
   }
   var notifLog = [];
   function notify(o) {
@@ -1477,6 +1483,7 @@
     inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') doLogin(); });
     $('.lg-pass button', lg).addEventListener('click', doLogin);
     $('.lg-av', lg).addEventListener('click', doLogin);
+    $('.lg-av', lg).addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); doLogin(); } });
   }
   function sleepScreen() {
     var s = $('#shutdown'); s.textContent = ''; s.classList.add('show');

@@ -2,15 +2,31 @@
 <html lang="fr" data-theme="light" data-accent="indigo" data-size="md" data-font="sf">
 <head>
   <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Compétences techniques de Reda Bouali — réseaux, cybersécurité, systèmes, virtualisation.">
+  <link rel="canonical" href="https://redahfir.github.io/Portfolio/skills.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Reda Bouali — Portfolio">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:url" content="https://redahfir.github.io/Portfolio/skills.html">
+  <meta property="og:title" content="Compétences | Reda Bouali — Portfolio">
+  <meta property="og:description" content="Compétences techniques de Reda Bouali — réseaux, cybersécurité, systèmes, virtualisation.">
+  <meta property="og:image" content="https://redahfir.github.io/Portfolio/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Reda Bouali, alternant IT et étudiant en L3 Informatique option IA">
+  <meta name="twitter:card" content="summary_large_image">
   <title>Compétences | Reda Bouali — Portfolio</title>
   <script>
     (function(){var t=localStorage.getItem('theme')||'light',a=localStorage.getItem('accent')||'indigo',s=localStorage.getItem('size')||'md',f=localStorage.getItem('font')||'sf',r=document.documentElement;r.setAttribute('data-theme',t);r.setAttribute('data-accent',a);r.setAttribute('data-size',s);r.setAttribute('data-font',f);try{if(window.top!==window.self&&window.parent.__MACOS__)r.classList.add('in-mac');}catch(e){}})();
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -43,7 +59,7 @@
   </div>
 </nav>
 
-<aside id="settings-panel" class="settings-panel" aria-hidden="true">
+<aside id="settings-panel" class="settings-panel" aria-hidden="true" inert>
   <div class="settings-header">
     <span class="settings-title">Apparence</span>
     <button id="settings-close" class="settings-close">✕</button>
@@ -229,11 +245,17 @@
         white-space: nowrap;
         flex-shrink: 0;
       }
-      .ctx-stage  { background: rgba(52,199,89,.13);  color: #2DA44E; }
-      .ctx-stage2 { background: rgba(0,122,255,.11);  color: #007AFF; }
-      .ctx-ap     { background: rgba(175,82,222,.12); color: #AF52DE; }
-      .ctx-alt    { background: rgba(94,92,230,.13); color: #5E5CE6; }
-      .ctx-cours  { background: rgba(255,149,0,.13);  color: #E08000; }
+      .ctx-stage  { background: rgba(52,199,89,.13);  color: #1A7F37; }
+      .ctx-stage2 { background: rgba(0,122,255,.11);  color: #0058B8; }
+      .ctx-ap     { background: rgba(175,82,222,.12); color: #8A3BB5; }
+      .ctx-alt    { background: rgba(94,92,230,.13); color: #4846C4; }
+      .ctx-cours  { background: rgba(255,149,0,.13);  color: #9A5300; }
+      [data-theme="dark"] .ctx-stage  { color: #4CD964; }
+      [data-theme="dark"] .ctx-stage2 { color: #4DA3FF; }
+      [data-theme="dark"] .ctx-ap     { color: #D08CF5; }
+      [data-theme="dark"] .ctx-alt    { color: #9C9BFF; }
+      [data-theme="dark"] .ctx-cours  { color: #FFB340; }
+      [data-theme="dark"] .ctx-anssi  { color: #7FA8FF; }
       .ctx-anssi  { background: rgba(0,60,180,.12);  color: #003CB4; }
       [data-theme="light"] .ctx-anssi { background: rgba(0,60,180,.1); }
       .ctx-perso  { background: rgba(128,128,128,.1); }
@@ -252,7 +274,7 @@
           <div class="skill-item"><span class="skill-name">PostgreSQL (SQL, JSONB, upsert, SSL)</span><span class="skill-ctx ctx-alt">Alternance</span></div>
           <div class="skill-item"><span class="skill-name">Airtable / Baserow (API, limites)</span><span class="skill-ctx ctx-alt">Alternance</span></div>
           <div class="skill-item"><span class="skill-name">Tests de charge &amp; benchmark</span><span class="skill-ctx ctx-alt">Alternance</span></div>
-          <div class="skill-item"><span class="skill-name">MySQL / MariaDB</span><span class="skill-ctx ctx-stage2">Stage 2</span></div>
+          <div class="skill-item"><span class="skill-name">MySQL / MariaDB</span><span class="skill-ctx ctx-stage2">Imagix 2026</span></div>
           <div class="skill-item"><span class="skill-name">Archivage de données volumineuses</span><span class="skill-ctx ctx-alt">Alternance</span></div>
         </div>
       </div>
@@ -266,7 +288,7 @@
           <div class="skill-item"><span class="skill-name">n8n (workflows, API REST)</span><span class="skill-ctx ctx-alt">Alternance</span></div>
           <div class="skill-item"><span class="skill-name">Docker / Docker Compose</span><span class="skill-ctx ctx-alt">Alternance</span></div>
           <div class="skill-item"><span class="skill-name">Reverse proxy Caddy, HTTPS, CA locale</span><span class="skill-ctx ctx-alt">Alternance</span></div>
-          <div class="skill-item"><span class="skill-name">Tailscale (VPN mesh, Funnel)</span><span class="skill-ctx ctx-alt">Alternance</span></div>
+          <div class="skill-item"><span class="skill-name">Tailscale (VPN mesh)</span><span class="skill-ctx ctx-alt">Alternance</span></div>
           <div class="skill-item"><span class="skill-name">Clever Cloud (PaaS, add-ons PG)</span><span class="skill-ctx ctx-alt">Alternance</span></div>
           <div class="skill-item"><span class="skill-name">Python (scripts, psycopg)</span><span class="skill-ctx ctx-alt">Alternance</span></div>
           <div class="skill-item"><span class="skill-name">Kubernetes (notions, kubectl)</span><span class="skill-ctx ctx-perso">Personnel</span></div>
@@ -279,11 +301,11 @@
           <h3>Réseaux &amp; Infrastructure</h3>
         </div>
         <div class="skill-list">
-          <div class="skill-item"><span class="skill-name">TCP/IP, OSI, routage</span><span class="skill-ctx ctx-cours">Formation</span></div>
-          <div class="skill-item"><span class="skill-name">VLAN, switching</span><span class="skill-ctx ctx-cours">Formation</span></div>
-          <div class="skill-item"><span class="skill-name">OPNsense / pfSense</span><span class="skill-ctx ctx-ap">AP</span></div>
-          <div class="skill-item"><span class="skill-name">VPN (IPSec, Clavister)</span><span class="skill-ctx ctx-stage">Stage 1</span></div>
-          <div class="skill-item"><span class="skill-name">DNS, DHCP, NTP</span><span class="skill-ctx ctx-stage">Stage 1</span></div>
+          <div class="skill-item"><span class="skill-name">TCP/IP, OSI, routage</span><span class="skill-ctx ctx-cours">BTS SIO</span></div>
+          <div class="skill-item"><span class="skill-name">VLAN, switching</span><span class="skill-ctx ctx-cours">BTS SIO</span></div>
+          <div class="skill-item"><span class="skill-name">OPNsense / pfSense</span><span class="skill-ctx ctx-ap">Atelier BTS</span></div>
+          <div class="skill-item"><span class="skill-name">VPN (IPSec, Clavister)</span><span class="skill-ctx ctx-stage">Imagix 2025</span></div>
+          <div class="skill-item"><span class="skill-name">DNS, DHCP, NTP</span><span class="skill-ctx ctx-stage">Imagix 2025</span></div>
         </div>
       </div>
 
@@ -293,9 +315,9 @@
           <h3>Cybersécurité</h3>
         </div>
         <div class="skill-list">
-          <div class="skill-item"><span class="skill-name">Règles pare-feu</span><span class="skill-ctx ctx-ap">AP</span></div>
-          <div class="skill-item"><span class="skill-name">Durcissement systèmes</span><span class="skill-ctx ctx-stage2">Stage 2</span></div>
-          <div class="skill-item"><span class="skill-name">Politiques de sécurité (GPO)</span><span class="skill-ctx ctx-stage">Stage 1</span></div>
+          <div class="skill-item"><span class="skill-name">Règles pare-feu</span><span class="skill-ctx ctx-ap">Atelier BTS</span></div>
+          <div class="skill-item"><span class="skill-name">Durcissement systèmes</span><span class="skill-ctx ctx-stage2">Imagix 2026</span></div>
+          <div class="skill-item"><span class="skill-name">Politiques de sécurité (GPO)</span><span class="skill-ctx ctx-stage">Imagix 2025</span></div>
           <div class="skill-item"><span class="skill-name">Analyse de vulnérabilités</span><span class="skill-ctx ctx-anssi">ANSSI</span></div>
           <div class="skill-item"><span class="skill-name">Sécurité de l'authentification</span><span class="skill-ctx ctx-anssi">ANSSI</span></div>
           <div class="skill-item"><span class="skill-name">Sécurité sur internet</span><span class="skill-ctx ctx-anssi">ANSSI</span></div>
@@ -308,10 +330,10 @@
           <h3>Systèmes</h3>
         </div>
         <div class="skill-list">
-          <div class="skill-item"><span class="skill-name">Windows Server — AD, GPO</span><span class="skill-ctx ctx-stage">Stage 1</span></div>
-          <div class="skill-item"><span class="skill-name">Linux Debian / Ubuntu 24.04</span><span class="skill-ctx ctx-stage2">Stage 2</span></div>
-          <div class="skill-item"><span class="skill-name">Scripts Bash / PowerShell</span><span class="skill-ctx ctx-stage2">Stage 2</span></div>
-          <div class="skill-item"><span class="skill-name">Python — MySQL/GLPI</span><span class="skill-ctx ctx-stage2">Stage 2</span></div>
+          <div class="skill-item"><span class="skill-name">Windows Server — AD, GPO</span><span class="skill-ctx ctx-stage">Imagix 2025</span></div>
+          <div class="skill-item"><span class="skill-name">Linux Debian / Ubuntu 24.04</span><span class="skill-ctx ctx-stage2">Imagix 2026</span></div>
+          <div class="skill-item"><span class="skill-name">Scripts Bash / PowerShell</span><span class="skill-ctx ctx-stage2">Imagix 2026</span></div>
+          <div class="skill-item"><span class="skill-name">Python — MySQL/GLPI</span><span class="skill-ctx ctx-stage2">Imagix 2026</span></div>
           <div class="skill-item"><span class="skill-name">OpenLDAP</span><span class="skill-ctx ctx-perso">Personnel</span></div>
         </div>
       </div>
@@ -322,10 +344,10 @@
           <h3>Virtualisation &amp; Supervision</h3>
         </div>
         <div class="skill-list">
-          <div class="skill-item"><span class="skill-name">VMware ESXi</span><span class="skill-ctx ctx-stage2">Stage 2</span></div>
+          <div class="skill-item"><span class="skill-name">VMware ESXi</span><span class="skill-ctx ctx-stage2">Imagix 2026</span></div>
           <div class="skill-item"><span class="skill-name">Proxmox VE</span><span class="skill-ctx ctx-perso">Personnel</span></div>
-          <div class="skill-item"><span class="skill-name">Zabbix — supervision parc</span><span class="skill-ctx ctx-stage2">Stage 2</span></div>
-          <div class="skill-item"><span class="skill-name">GLPI — gestion de parc</span><span class="skill-ctx ctx-stage">Stage 1</span></div>
+          <div class="skill-item"><span class="skill-name">Zabbix — supervision parc</span><span class="skill-ctx ctx-stage2">Imagix 2026</span></div>
+          <div class="skill-item"><span class="skill-name">GLPI — gestion de parc</span><span class="skill-ctx ctx-stage">Imagix 2025</span></div>
           <div class="skill-item"><span class="skill-name">Docker</span><span class="skill-ctx ctx-perso">Personnel</span></div>
         </div>
       </div>

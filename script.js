@@ -84,14 +84,26 @@
       if (!settingsPanel) return;
       settingsPanel.classList.add('open');
       settingsPanel.setAttribute('aria-hidden', 'false');
+      settingsPanel.inert = false;
       document.body.style.overflow = 'hidden';
+      const first = settingsPanel.querySelector('button');
+      if (first) first.focus();
     }
     function closeSettings() {
       if (!settingsPanel) return;
       settingsPanel.classList.remove('open');
       settingsPanel.setAttribute('aria-hidden', 'true');
+      settingsPanel.inert = true;
       document.body.style.overflow = '';
     }
+    /* Fermé : le panneau ne doit pas être atteignable au clavier */
+    if (settingsPanel) settingsPanel.inert = true;
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && settingsPanel && settingsPanel.classList.contains('open')) {
+        closeSettings();
+        if (settingsBtn) settingsBtn.focus();
+      }
+    });
 
     if (settingsBtn) settingsBtn.addEventListener('click', () => {
       springPop(settingsBtn);
