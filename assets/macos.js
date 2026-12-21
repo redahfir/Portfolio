@@ -35,7 +35,7 @@
     name: 'Reda Bouali',
     email: '', /* lu depuis contact.html, pour n'avoir l'adresse qu'à un seul endroit */
     phone: '+33 6 52 22 41 27',
-    linkedin: 'https://www.linkedin.com/in/reda-bouali-642252327',
+    linkedin: 'https://www.linkedin.com/in/redabouali/',
     github: 'https://github.com/redahfir'
   };
   var emailReady = fetch('contact.html').then(function (r) { return r.text(); }).then(function (t) {
