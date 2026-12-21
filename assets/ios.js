@@ -30,7 +30,7 @@
   /* ── Données ──────────────────────────────────────────────── */
   var LINKS = {
     github: 'https://github.com/redahfir',
-    linkedin: 'https://www.linkedin.com/in/reda-bouali-642252327'
+    linkedin: 'https://www.linkedin.com/in/redabouali/'
   };
   /* E-mail et téléphone : lus dans contact.html (seul endroit où ils sont écrits). */
   var PROFILE = { email: '', tel: '' };
