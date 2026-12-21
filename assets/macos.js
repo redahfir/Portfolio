@@ -1121,7 +1121,7 @@
   function buildMenubar() {
     var left = $('#mb-left'); if (!left) return;
     left.innerHTML = '';
-    var apple = h('<div class="mb-item mb-apple" aria-label="Menu principal" role="button">' + I.APPLE + '</div>');
+    var apple = h('<div class="mb-item mb-apple" aria-label="Menu Apple" role="button">' + I.APPLE + '</div>');
     left.appendChild(apple);
     bindMenuTitle(apple, appleMenu);
     menusFor(activeApp).forEach(function (m, i) {
