@@ -111,6 +111,12 @@
         '<path d="M37 26c2 0 4 6 5 9 1 3-3 5-3 7 1 5 8 13 13 14 2 0 4-4 7-3 3 1 9 3 9 5 0 4-5 9-9 9-14 0-30-16-30-30 0-4 5-9 8-11z" fill="#fff"/>';
     },
     imagix: function () { return null; },
+    loisirs: function (i) {
+      return '<defs>' + g(i + 'a', '#FF6FA5', '#D81E6B') + shineDef(i) + '</defs><rect ' + SQ + ' fill="url(#' + i + 'a)"/>' + shine(i) +
+        '<path d="M35 34 H65 C76 34 80 46 82 58 C84 70 74 75 67 67 L62 61 H38 L33 67 C26 75 16 70 18 58 C20 46 24 34 35 34 Z" fill="#fff"/>' +
+        '<path d="M37 41 V53 M31 47 H43" stroke="#D81E6B" stroke-width="4.4" stroke-linecap="round"/>' +
+        '<circle cx="60" cy="50.5" r="3.2" fill="#D81E6B"/><circle cx="67" cy="43.5" r="3.2" fill="#D81E6B"/>';
+    },
     trash: function (i) {
       return '<defs>' + g(i + 'a', '#F4F6F8', '#C9CED6') + '</defs>' +
         '<path d="M22 26 H78 L72 88 Q71 92 67 92 H33 Q29 92 28 88 Z" fill="url(#' + i + 'a)" fill-opacity=".92" stroke="#A9AFB8" stroke-width="1"/>' +

@@ -76,6 +76,7 @@
     missions: { name: 'Missions', icon: 'missions', page: 'missions.html', kw: 'e5 bts opnsense glpi zabbix aide utilisateurs dhcp pare-feu' },
     certs: { name: 'Certifications', icon: 'certs', page: 'pix.html', kw: 'pix anssi secnumacademie mooc' },
     imagix: { name: 'Imagix', icon: 'imagix', page: 'imagix.html', kw: 'cinema mons tournai huy belgique stage entreprise' },
+    loisirs: { name: 'Loisirs', icon: 'loisirs', page: 'loisirs.html', kw: 'loisirs jeux video gaming cyberpunk 2077 elden ring assassins creed ghost of tsushima boxe sport cinema films series game of thrones animes manga' },
     cv: { name: 'CV', icon: 'pdf', page: 'cv.html', kw: 'curriculum vitae telecharger' },
     contact: { name: 'Contact', icon: 'contact', page: 'contact.html', kw: 'email telephone linkedin adresse' },
     preview: { name: 'Aperçu', icon: 'preview', w: 820, h: 760 },
@@ -84,8 +85,8 @@
     settings: { name: 'Réglages Système', icon: 'settings', w: 760, h: 560, kw: 'apparence mode sombre fond ecran dock' },
     system: { name: 'À propos de ce Mac', icon: 'finder', hidden: true }
   };
-  var DOCK = ['finder', 'launchpad', 'safari', 'mail', '|', 'about', 'experiences', 'skills', 'projects', 'missions', 'certs', 'imagix', 'preview', 'photos', 'terminal', 'settings', '|', 'trash'];
-  var LAUNCHPAD = ['about', 'experiences', 'skills', 'projects', 'missions', 'certs', 'imagix', 'cv', 'contact', 'safari', 'mail', 'preview', 'photos', 'terminal', 'settings', 'finder'];
+  var DOCK = ['finder', 'launchpad', 'safari', 'mail', '|', 'about', 'experiences', 'skills', 'projects', 'missions', 'certs', 'imagix', 'loisirs', 'preview', 'photos', 'terminal', 'settings', '|', 'trash'];
+  var LAUNCHPAD = ['about', 'experiences', 'skills', 'projects', 'missions', 'certs', 'imagix', 'loisirs', 'cv', 'contact', 'safari', 'mail', 'preview', 'photos', 'terminal', 'settings', 'finder'];
   var PAGE_TO_APP = {};
   Object.keys(APPS).forEach(function (k) { if (APPS[k].page) PAGE_TO_APP[APPS[k].page] = k; });
 
@@ -103,7 +104,7 @@
     icloud: { name: 'iCloud Drive', items: function () { return [folder('Portfolio', 'portfolio'), folder('Documents', 'documents')]; } },
     hd: { name: 'Macintosh HD', items: function () { return [folder('Applications', 'applications'), folder('Utilisateurs', 'users'), folder('Bibliothèque', 'empty'), folder('Système', 'empty')]; } },
     users: { name: 'Utilisateurs', items: function () { return [folder('reda', 'home'), folder('Partagé', 'empty')]; } },
-    portfolio: { name: 'Portfolio', items: function () { return ['about', 'experiences', 'skills', 'projects', 'missions', 'certs', 'imagix', 'cv', 'contact'].map(pageDoc); } },
+    portfolio: { name: 'Portfolio', items: function () { return ['about', 'experiences', 'skills', 'projects', 'missions', 'certs', 'imagix', 'loisirs', 'cv', 'contact'].map(pageDoc); } },
     missionsfs: { name: 'Missions BTS', items: function () { return [folder('OPNsense', 'album:opnsense'), folder('GLPI', 'album:glpi'), folder('Zabbix', 'album:zabbix'), folder('Aide utilisateurs', 'album:aide'), DOCS.e5, pageDoc('missions')]; } },
     imagixfs: { name: 'Imagix', items: function () { return ALBUMS.imagix.items.concat([pageDoc('imagix')]); } },
     trash: { name: 'Corbeille', items: function () { return []; } },
@@ -885,7 +886,7 @@
       },
       open: function (a) {
         var q = norm(a || '').replace(/\.(app|html|pdf|txt)$/, '').trim();
-        var alias = { cv: 'cv', cv_reda_bouali: 'preview', projets: 'projects', projects: 'projects', missions: 'missions', experiences: 'experiences', experience: 'experiences', competences: 'skills', skills: 'skills', contact: 'contact', about: 'about', 'a propos': 'about', imagix: 'imagix', certifications: 'certs', safari: 'safari', mail: 'mail', photos: 'photos', finder: 'finder', reglages: 'settings', settings: 'settings', terminal: 'terminal', '.': 'finder' };
+        var alias = { cv: 'cv', cv_reda_bouali: 'preview', projets: 'projects', projects: 'projects', missions: 'missions', experiences: 'experiences', experience: 'experiences', competences: 'skills', skills: 'skills', contact: 'contact', about: 'about', 'a propos': 'about', imagix: 'imagix', loisirs: 'loisirs', jeux: 'loisirs', certifications: 'certs', safari: 'safari', mail: 'mail', photos: 'photos', finder: 'finder', reglages: 'settings', settings: 'settings', terminal: 'terminal', '.': 'finder' };
         var app = alias[q] || Object.keys(APPS).filter(function (k) { return norm(APPS[k].name) === q; })[0];
         if (!app) return 'The file /Users/reda/' + esc(a || '') + ' does not exist.';
         setTimeout(function () { openApp(app); }, 50); return null;
@@ -1036,7 +1037,7 @@
     ].concat(list.length ? [{ sep: 1 }].concat(list) : []);
   }
   function goItems() {
-    return ['about', 'experiences', 'skills', 'projects', 'missions', 'certs', 'imagix', 'cv', 'contact'].map(function (k) { return { label: APPS[k].name, action: function () { openApp(k); } }; });
+    return ['about', 'experiences', 'skills', 'projects', 'missions', 'certs', 'imagix', 'loisirs', 'cv', 'contact'].map(function (k) { return { label: APPS[k].name, action: function () { openApp(k); } }; });
   }
   function appleMenu() {
     return [

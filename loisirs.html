@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light" data-accent="indigo" data-size="md" data-font="sf">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Les loisirs de Reda Bouali : jeux vidéo, boxe, cinéma, séries et animés.">
+  <link rel="canonical" href="https://redahfir.github.io/Portfolio/loisirs.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Reda Bouali — Portfolio">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:url" content="https://redahfir.github.io/Portfolio/loisirs.html">
+  <meta property="og:title" content="Loisirs | Reda Bouali — Portfolio">
+  <meta property="og:description" content="Les loisirs de Reda Bouali : jeux vidéo, boxe, cinéma, séries et animés.">
+  <meta property="og:image" content="https://redahfir.github.io/Portfolio/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Reda Bouali, alternant IT et étudiant en L3 Informatique option IA">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Loisirs | Reda Bouali — Portfolio</title>
+  <script>
+    (function(){var t=localStorage.getItem('theme')||'light',a=localStorage.getItem('accent')||'indigo',s=localStorage.getItem('size')||'md',f=localStorage.getItem('font')||'sf',r=document.documentElement;r.setAttribute('data-theme',t);r.setAttribute('data-accent',a);r.setAttribute('data-size',s);r.setAttribute('data-font',f);try{if(window.top!==window.self&&window.parent.__MACOS__)r.classList.add('in-mac');}catch(e){}})();
+  </script>
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .games-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+    @media (max-width: 720px) { .games-grid { grid-template-columns: 1fr; gap: 1.1rem; } }
+    .game-card {
+      display: flex; flex-direction: column;
+      background: var(--bg-card);
+      border-radius: 22px; overflow: hidden;
+      box-shadow: 0 2px 16px rgba(0,0,0,.08);
+    }
+    [data-theme="dark"] .game-card { box-shadow: 0 0 0 1px rgba(255,255,255,.08); }
+    .game-art { display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; object-fit: cover; }
+    .game-body { padding: 1.25rem 1.4rem 1.4rem; }
+    .game-title { font-size: 1.25rem; font-weight: 800; line-height: 1.25; color: var(--text-1); }
+    .game-meta { margin-top: 0.25rem; font-size: 0.85rem; font-weight: 500; color: var(--text-2); }
+    .game-text { margin-top: 0.75rem; font-size: 0.93rem; line-height: 1.6; color: var(--text-2); }
+    .hobby-title { margin: 0 0 1.1rem; font-size: 1.6rem; font-weight: 800; letter-spacing: -0.02em; color: var(--text-1); }
+    .games-grid + .hobby-title { margin-top: 3rem; }
+    .game-card.wide { grid-column: 1 / -1; }
+    @media (min-width: 721px) {
+      .game-card.wide { flex-direction: row; align-items: center; }
+      .game-card.wide .game-art { width: 50%; flex-shrink: 0; }
+      .game-card.wide .game-body { padding: 1.5rem 2rem; }
+    }
+    .games-note { margin-top: 1.5rem; font-size: 0.8rem; line-height: 1.5; color: var(--text-2); }
+  </style>
+</head>
+<body>
+
+<nav class="navbar" role="navigation" aria-label="Navigation principale">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <span class="brand-mark">RB</span>
+      <span class="brand-name">Reda Bouali</span>
+    </a>
+    <ul class="nav-menu" id="nav-menu" role="list">
+      <li><a href="index.html"           class="nav-link">Accueil</a></li>
+      <li><a href="about.html"           class="nav-link">À propos</a></li>
+      <li><a href="experiences.html"     class="nav-link">Expériences</a></li>
+      <li><a href="skills.html"          class="nav-link">Compétences</a></li>
+      <li><a href="missions.html"    class="nav-link">Missions</a></li>
+      <li><a href="projects.html"    class="nav-link">Projets</a></li>
+      <li><a href="cv.html"          class="nav-link">CV</a></li>
+      <li><a href="pix.html"         class="nav-link">Certifications</a></li>
+      <li><a href="imagix.html"      class="nav-link">Imagix</a></li>
+      <li><a href="loisirs.html"     class="nav-link active">Loisirs</a></li>
+      <li><a href="contact.html"     class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="theme-toggle" class="nav-icon-btn" aria-label="Basculer le thème"><span id="theme-icon">🌙</span></button>
+      <button id="settings-btn" class="nav-icon-btn" aria-label="Paramètres">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </button>
+      <button id="nav-burger" class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<aside id="settings-panel" class="settings-panel" aria-hidden="true" inert>
+  <div class="settings-header">
+    <span class="settings-title">Apparence</span>
+    <button id="settings-close" class="settings-close">✕</button>
+  </div>
+  <div class="settings-section">
+    <p class="settings-label">Couleur d'accent</p>
+    <div class="settings-row">
+      <button class="accent-dot indigo" data-set-accent="indigo" aria-label="Indigo"></button>
+      <button class="accent-dot cyan"   data-set-accent="cyan"   aria-label="Cyan"></button>
+      <button class="accent-dot amber"  data-set-accent="amber"  aria-label="Ambre"></button>
+    </div>
+  </div>
+  <div class="settings-section">
+    <p class="settings-label">Taille du texte</p>
+    <div class="settings-row">
+      <button class="size-btn" data-set-size="sm">A<small>A</small></button>
+      <button class="size-btn active" data-set-size="md">A</button>
+      <button class="size-btn" data-set-size="lg"><big>A</big></button>
+    </div>
+  </div>
+  <div class="settings-section">
+    <p class="settings-label">Police</p>
+    <div class="settings-row">
+      <button class="font-btn active" data-set-font="sf">SF / Inter</button>
+      <button class="font-btn" data-set-font="manrope">Manrope</button>
+      <button class="font-btn" data-set-font="mono">Mono</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ═══ PAGE HERO ════════════════════════════════════════════ -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-inner reveal">
+      <p class="section-eyebrow">En dehors du travail</p>
+      <h1 class="page-title">Mes loisirs</h1>
+      <p class="page-subtitle">En dehors de l'informatique : les jeux vidéo, la boxe, le cinéma, les séries et les animés.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ LOISIRS ══════════════════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <h2 class="hobby-title">Jeux vidéo</h2>
+    <div class="games-grid">
+      <article class="game-card reveal">
+        <img class="game-art" src="assets/loisirs/cyberpunk.svg" alt="Ville futuriste au coucher du soleil, avec enseignes au néon et voitures volantes" width="1200" height="750">
+        <div class="game-body">
+          <h3 class="game-title">Cyberpunk 2077</h3>
+          <p class="game-meta">CD Projekt RED · 2020 · Jeu de rôle en monde ouvert</p>
+          <p class="game-text">On y incarne V, mercenaire à Night City, une mégapole futuriste où les implants cybernétiques font partie du quotidien.</p>
+        </div>
+      </article>
+      <article class="game-card reveal">
+        <img class="game-art" src="assets/loisirs/elden-ring.svg" alt="Chevalier face à un arbre doré géant et à un château" width="1200" height="750">
+        <div class="game-body">
+          <h3 class="game-title">Elden Ring</h3>
+          <p class="game-meta">FromSoftware · 2022 · Action-RPG en monde ouvert</p>
+          <p class="game-text">Un voyage exigeant à travers l'Entre-terre, un univers imaginé par Hidetaka Miyazaki avec l'écrivain George R. R. Martin.</p>
+        </div>
+      </article>
+      <article class="game-card reveal">
+        <img class="game-art" src="assets/loisirs/assassins-creed.svg" alt="Personnage encapuchonné au-dessus des toits d'une ville de la Renaissance" width="1200" height="750">
+        <div class="game-body">
+          <h3 class="game-title">Assassin's Creed</h3>
+          <p class="game-meta">Ubisoft · Série lancée en 2007 · Action et infiltration</p>
+          <p class="game-text">Une série qui fait voyager dans l'histoire, de l'Égypte antique à la Renaissance italienne, entre infiltration et escalade.</p>
+        </div>
+      </article>
+      <article class="game-card reveal">
+        <img class="game-art" src="assets/loisirs/ghost-of-tsushima.svg" alt="Samouraï dans un champ d'herbes hautes devant un soleil rouge et un torii" width="1200" height="750">
+        <div class="game-body">
+          <h3 class="game-title">Ghost of Tsushima</h3>
+          <p class="game-meta">Sucker Punch · 2020 · Action-aventure</p>
+          <p class="game-text">Au Japon, en 1274, le samouraï Jin Sakai défend l'île de Tsushima contre l'invasion mongole.</p>
+        </div>
+      </article>
+    </div>
+    <h2 class="hobby-title">Boxe</h2>
+    <div class="games-grid">
+      <article class="game-card wide reveal">
+        <img class="game-art" src="assets/loisirs/boxe.svg" alt="Gants de boxe rouges suspendus au-dessus d'un ring" width="1200" height="750" loading="lazy">
+        <div class="game-body">
+          <h3 class="game-title">Le noble art</h3>
+          <p class="game-meta">Sport de combat</p>
+          <p class="game-text">Avec les jeux vidéo, la boxe est l'un de mes loisirs principaux.</p>
+        </div>
+      </article>
+    </div>
+    <h2 class="hobby-title">Cinéma et séries</h2>
+    <div class="games-grid">
+      <article class="game-card reveal">
+        <img class="game-art" src="assets/loisirs/game-of-thrones.svg" alt="Forteresse sous la neige survolée par des dragons" width="1200" height="750" loading="lazy">
+        <div class="game-body">
+          <h3 class="game-title">Game of Thrones</h3>
+          <p class="game-meta">HBO · 2011 – 2019 · 8 saisons</p>
+          <p class="game-text">Ma série préférée. Les grandes familles de Westeros s'y disputent le Trône de fer, d'après les romans de George R. R. Martin.</p>
+        </div>
+      </article>
+      <article class="game-card reveal">
+        <img class="game-art" src="assets/loisirs/cinema.svg" alt="Salle de cinéma avec des spectateurs face à un coucher de soleil à l'écran" width="1200" height="750" loading="lazy">
+        <div class="game-body">
+          <h3 class="game-title">Le cinéma</h3>
+          <p class="game-meta">Films et séries</p>
+          <p class="game-text">Le cinéma et les séries font aussi partie de mes loisirs principaux.</p>
+        </div>
+      </article>
+    </div>
+    <h2 class="hobby-title">Animés</h2>
+    <div class="games-grid">
+      <article class="game-card wide reveal">
+        <img class="game-art" src="assets/loisirs/animes.svg" alt="Élève de dos sur une colline, sous un cerisier en fleurs et un ciel d'été" width="1200" height="750" loading="lazy">
+        <div class="game-body">
+          <h3 class="game-title">Les animés</h3>
+          <p class="game-meta">Animation japonaise</p>
+          <p class="game-text">J'aime aussi regarder des animés.</p>
+        </div>
+      </article>
+    </div>
+    <p class="games-note">Illustrations originales créées pour ce portfolio. Les noms des jeux et de la série appartiennent à leurs ayants droit respectifs.</p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <span class="footer-brand">Reda Bouali</span>
+      <nav class="footer-nav">
+        <a href="about.html">À propos</a>
+        <a href="missions.html">Missions</a>
+        <a href="cv.html">CV</a>
+        <a href="imagix.html">Imagix</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <span class="footer-copy">© 2026 — Reda Bouali</span>
+    </div>
+  </div>
+</footer>
+
+<button id="back-to-top" aria-label="Retour en haut">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
