@@ -3661,3 +3661,10 @@ html.in-mac .page-hero + * + .section { padding-top: 1rem; }
 /* Photo de profil (À propos) */
 .info-avatar { overflow: hidden; }
 .info-photo { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* Barre de navigation : 11 liens, resserrés sur les fenêtres étroites */
+@media (min-width: 861px) and (max-width: 1120px) {
+  .brand-name { display: none; }
+  .nav-menu { gap: 0; }
+  .nav-link { padding-left: 0.4rem; padding-right: 0.4rem; font-size: 0.78rem; }
+}

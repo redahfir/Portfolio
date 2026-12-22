@@ -65,6 +65,7 @@
     missions: { name: 'Missions', icon: 'missions', page: 'missions.html', kw: 'e5 bts opnsense glpi zabbix aide utilisateurs dhcp pare-feu' },
     certs: { name: 'Certifications', icon: 'certs', page: 'pix.html', kw: 'pix anssi secnumacademie mooc' },
     imagix: { name: 'Imagix', icon: 'imagix', page: 'imagix.html', kw: 'cinema mons tournai huy belgique stage entreprise' },
+    loisirs: { name: 'Loisirs', icon: 'loisirs', page: 'loisirs.html', kw: 'loisirs jeux video gaming cyberpunk 2077 elden ring assassins creed ghost of tsushima boxe sport cinema films series game of thrones animes manga' },
     cv: { name: 'CV', icon: 'cvdoc', page: 'cv.html', kw: 'curriculum vitae telecharger pdf' },
     contact: { name: 'Contact', icon: 'contact', page: 'contact.html', kw: 'email telephone linkedin adresse appeler' },
     photos: { name: 'Photos', icon: 'photos', kw: 'images captures albums opnsense glpi zabbix' },
@@ -75,7 +76,7 @@
   };
   var PAGES = [
     ['experiences', 'skills', 'projects', 'missions', 'certs', 'imagix', 'cv', 'files'],
-    ['contact', 'settings']
+    ['loisirs', 'contact', 'settings']
   ];
   var DOCK = ['about', 'safari', 'mail', 'photos'];
   var TOPICS = [
@@ -86,7 +87,8 @@
     { t: 'Serveur Docker sécurisé (Caddy, Tailscale)', s: 'Projets', app: 'projects' },
     { t: 'Supervision Zabbix et GLPI', s: 'Missions', app: 'missions' },
     { t: 'Pare-feu OPNsense', s: 'Missions', app: 'missions' },
-    { t: 'Stages chez Imagix (Belgique)', s: 'Imagix', app: 'imagix' }
+    { t: 'Stages chez Imagix (Belgique)', s: 'Imagix', app: 'imagix' },
+    { t: 'Jeux vidéo, boxe, séries et animés', s: 'Loisirs', app: 'loisirs' }
   ];
 
   /* ── Icônes ───────────────────────────────────────────────── */
